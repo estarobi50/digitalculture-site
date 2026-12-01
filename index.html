@@ -3680,6 +3680,16 @@ header>*{position:relative;z-index:1}
 .hamburger.open span{opacity:0!important;transform:none!important}
 .hamburger.open::after{opacity:1;transform:scale(1)}
 </style>
+<style id="hero-text-size">
+/* Larger hero eyebrow + tagline, sized to fill the hero copy column */
+.hero h1.hero-title{font-size:clamp(1rem,1.38vw,1.4rem)!important;letter-spacing:.09em!important;line-height:1.4!important;white-space:nowrap}
+.hero .hero-copy>p:not(.hero-sub):not(.hero-disclaimer){font-size:clamp(1.35rem,1.85vw,1.85rem)!important;line-height:1.5!important;max-width:min(44ch,100%)!important}
+@media(max-width:768px){
+  .hero h1.hero-title{font-size:clamp(.95rem,4.6vw,1.15rem)!important;letter-spacing:.04em!important}
+  .hero .hero-copy>p:not(.hero-sub):not(.hero-disclaimer){font-size:clamp(1.2rem,5.2vw,1.35rem)!important;line-height:1.5!important}
+}
+@media(max-width:360px){.hero h1.hero-title{font-size:.9rem!important;letter-spacing:.02em!important}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
