@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Enterprise-Grade IT for Bergen County Businesses | Digital Culture IT Solutions</title>
-    <meta name="description" content="Enterprise-grade IT for Bergen County, NJ businesses: networks, Microsoft 365, AWS cloud, web design and hosting, with same-day support. Since 1999.">
+    <meta name="description" content="Enterprise-grade IT for Bergen County, NJ businesses: networks, Microsoft 365, AWS cloud, custom web apps, web design and hosting, with same-day support. Since 1999.">
     <meta name="keywords" content="IT consulting Bergen County, AWS consulting NJ, cloud migration, web development and design, managed IT services New Jersey">
     <meta name="author" content="Digital Culture IT Solutions">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -44,7 +44,7 @@
       "@id": "https://digitalcultureit.com/#business",
       "name": "Digital Culture IT Solutions",
       "alternateName": "Digital Culture IT",
-      "description": "Enterprise-grade IT for small and mid-sized businesses in Bergen County, NJ: networks, AWS cloud, VMware, Microsoft 365, web development, design and hosting, with same-day support.",
+      "description": "Enterprise-grade IT for small and mid-sized businesses in Bergen County, NJ: networks, AWS cloud, VMware, Microsoft 365, custom web app development, website design and hosting, with same-day support.",
       "url": "https://digitalcultureit.com/",
       "telephone": "+1-551-236-4157",
       "email": "digitalcultureits@gmail.com",
@@ -65,7 +65,8 @@
         "IT Infrastructure Consulting",
         "AWS Cloud Migration",
         "Managed IT Services",
-        "Web Development and Design",
+        "Custom Web Application Development",
+        "Website Design and Hosting",
         "AI Business Assistant Setup and Automation",
         "Microsoft 365 Deployment",
         "VMware Consulting",
@@ -3783,6 +3784,19 @@ h1,h2,h3,.section-title,.hero h1.hero-headline,.logo,.footer-logo,.stat-number,.
 .hero h1.hero-headline{letter-spacing:-.03em!important}
 .stat-label,.tagline,.services-secondary-label,.founder-title,.footer-col h4,footer h4,.hero .hero-copy > p.hero-eyebrow.hero-eyebrow span{font-family:var(--mono)!important}
 .stat-label,.tagline,.services-secondary-label,.founder-title,.footer-col h4,footer h4{letter-spacing:.08em!important}
+
+/* ── Services (2026-12): five featured cards; the last spans the row on desktop ── */
+.service-cta{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.4rem;font-weight:600;font-size:.98rem;color:#8ec5ff!important;text-decoration:none;border-bottom:1px solid rgba(142,197,255,.35);padding-bottom:2px;transition:border-color .2s ease,gap .2s ease}
+.service-cta svg{width:16px;height:16px;flex:none}
+.service-cta:hover,.service-cta:focus-visible{border-color:#8ec5ff;gap:.7rem}
+.service-cta:focus-visible{outline:2px solid #8ec5ff;outline-offset:3px;border-radius:2px}
+@media (min-width:900px){
+  .services-featured .service-card-wide{grid-column:1/-1}
+  .services-featured .service-card-wide .service-points{columns:2;column-gap:2.5rem}
+  .services-featured .service-card-wide .service-points li{break-inside:avoid}
+  .services-featured .service-card-wide > p{max-width:62rem}
+}
+@media (prefers-reduced-motion:reduce){.service-cta{transition:none}}
 </style>
 </head>
 <body>
@@ -4110,21 +4124,35 @@ h1,h2,h3,.section-title,.hero h1.hero-headline,.logo,.footer-logo,.stat-number,.
                         <li>Cost reviews and rightsizing</li>
                     </ul>
                 </div>
-                <!-- Web Development and Design -->
+                <!-- Custom Web App Development -->
+                <div class="service-card fade-in" id="web-apps">
+                    <div class="service-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" width="48" height="48" aria-hidden="true"><rect x="2.5" y="3.5" width="19" height="17" rx="2.5"/><line x1="2.5" y1="8" x2="21.5" y2="8"/><rect x="5.5" y="11" width="5.5" height="6.5" rx="1"/><line x1="13.5" y1="12" x2="18.5" y2="12"/><line x1="13.5" y1="14.5" x2="18.5" y2="14.5"/><line x1="13.5" y1="17" x2="16.5" y2="17"/></svg></div>
+                    <h3>Custom Web App Development</h3>
+                    <p>Software built around the way your business actually works. We design and build web apps, client portals, and internal tools that replace spreadsheets and repetitive manual steps, so your team spends less time on busywork and your customers get a smoother experience. Each app runs on AWS in an account you own.</p>
+                    <ul class="service-points">
+                        <li>Discovery session to map the workflow and scope a first release</li>
+                        <li>Client portals, booking and intake forms, dashboards, and internal tools</li>
+                        <li>Secure sign-in and user roles, built for phones and desktops</li>
+                        <li>Connections to Microsoft 365 and the tools you already use</li>
+                        <li>Hosted on AWS in your own account, with source code you own</li>
+                    </ul>
+                    <a href="#contact" class="service-cta">Talk to us about your app idea<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                </div>
+                <!-- Website Design & Hosting -->
                 <div class="service-card fade-in">
                     <div class="service-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" width="48" height="48" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="2" y1="7" x2="22" y2="7"/><circle cx="4.75" cy="5" r="0.6" fill="currentColor" stroke="none"/><circle cx="7" cy="5" r="0.6" fill="currentColor" stroke="none"/><polyline points="8.5,10.5 6,12.5 8.5,14.5"/><polyline points="15.5,10.5 18,12.5 15.5,14.5"/><line x1="13" y1="9.5" x2="11" y2="15.5"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div>
-                    <h3>Web Development, Design &amp; Hosting</h3>
-                    <p>Custom websites and web applications designed for your business, built to load fast, work on every device, and bring in customers. From a clean brochure site to a full client portal, we handle design, development, hosting, and ongoing updates, so you have one team for the whole thing.</p>
+                    <h3>Website Design &amp; Hosting</h3>
+                    <p>Custom websites designed for your business, built to load fast, work on every device, and bring in customers. From a clean brochure site to an online store, we handle design, development, hosting, and ongoing updates, so you have one team for the whole thing.</p>
                     <ul class="service-points">
                         <li>Custom design and responsive, mobile-first development</li>
-                        <li>Business sites, online stores, and client portals</li>
+                        <li>Business sites, landing pages, and online stores</li>
                         <li>Managed hosting with SSL and backups</li>
                         <li>Domains, business email, and DNS setup</li>
                         <li>Speed and SEO tuning, plus ongoing updates and support</li>
                     </ul>
                 </div>
                 <!-- AI Solutions & Business Assistants -->
-                <div class="service-card fade-in">
+                <div class="service-card fade-in service-card-wide">
                     <div class="service-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" width="48" height="48" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/><circle cx="12" cy="3.5" r="1.5"/><circle cx="19.6" cy="7.8" r="1.5"/><circle cx="19.6" cy="16.2" r="1.5"/><circle cx="12" cy="20.5" r="1.5"/><circle cx="4.4" cy="16.2" r="1.5"/><circle cx="4.4" cy="7.8" r="1.5"/><line x1="12" y1="5" x2="12" y2="9.5"/><line x1="18.2" y1="8.5" x2="14.2" y2="10.8"/><line x1="18.2" y1="15.5" x2="14.2" y2="13.2"/><line x1="12" y1="19" x2="12" y2="14.5"/><line x1="5.8" y1="15.5" x2="9.8" y2="13.2"/><line x1="5.8" y1="8.5" x2="9.8" y2="10.8"/></svg></div>
                     <h3>AI Solutions &amp; Business Assistants</h3>
                     <p>Practical AI for small business. We set up AI assistants to take over the routine work that eats into your day, and we deploy AI-assisted apps and sites on AWS that you own and control, self-hosted with lower long-term costs. Everything is configured securely, and your team is trained to use it well.</p>
