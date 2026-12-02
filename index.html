@@ -3693,11 +3693,12 @@ header>*{position:relative;z-index:1}
 .hero .hero-grid::before{content:"";position:absolute;inset:-12% -4% -18%;z-index:-1;pointer-events:none;
   background:
     radial-gradient(38% 46% at 22% 42%,rgba(47,111,224,.22),transparent 70%),
-    radial-gradient(30% 40% at 78% 50%,rgba(201,188,255,.16),transparent 72%),
+    radial-gradient(26% 34% at 48% 62%,rgba(201,188,255,.12),transparent 72%),
     linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/56px 56px,
     linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/56px 56px;
   -webkit-mask:radial-gradient(70% 70% at 45% 50%,#000 35%,transparent 80%);mask:radial-gradient(70% 70% at 45% 50%,#000 35%,transparent 80%)}
-.hero .hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)!important;gap:clamp(2.5rem,5vw,5rem)!important;align-items:center}
+.hero .hero-grid{grid-template-columns:minmax(0,1fr)!important;gap:0!important;align-items:center}
+.hero .hero-copy{max-width:46rem}
 .hero .hero-copy{top:0!important}
 
 /* eyebrow: glass pill with a status dot */
@@ -3752,42 +3753,11 @@ header>*{position:relative;z-index:1}
 .hero-watch:hover .hero-watch-icon{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5)}
 .hero-watch:focus-visible{outline:2px solid var(--hx-sky);outline-offset:3px}
 
-/* console card (desktop) */
-.hero-console{position:relative;align-self:center;justify-self:end;width:100%;max-width:440px;padding:1.25rem 1.25rem 1.1rem;
-  color:var(--hx-ink);background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02)),var(--hx-glass);
-  border:1px solid var(--hx-line);border-radius:20px;-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);
-  box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(0,0,0,.2);
-  animation:hxRise 1s .3s cubic-bezier(.16,1,.3,1) both}
-.hero-console::before{content:"";position:absolute;left:24px;right:24px;top:-1px;height:1px;background:linear-gradient(90deg,transparent,rgba(142,197,255,.7),transparent)}
-.hc-head{display:flex;align-items:center;gap:.7rem;padding:0 .15rem 1rem;border-bottom:1px solid var(--hx-line)}
-.hc-dots{display:inline-flex;gap:5px}.hc-dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.18)}
-.hc-title{font:500 .78rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.04em;color:var(--hx-muted)}
-.hc-chip{margin-left:auto;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#bff0d2;
-  padding:.35rem .6rem;border-radius:999px;background:rgba(95,211,141,.12);border:1px solid rgba(95,211,141,.3)}
-.hc-steps{list-style:none;margin:0;padding:.6rem 0;position:relative}
-.hc-step{position:relative;display:flex;gap:1rem;align-items:flex-start;padding:.8rem .6rem;border-radius:12px}
-.hc-step.is-active{background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(142,197,255,.22)}
-.hc-num{position:relative;z-index:1;flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;
-  font:600 .74rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--hx-ink);background:#162236;border:1px solid var(--hx-line)}
-.hc-step.is-active .hc-num{background:linear-gradient(180deg,var(--hx-blue),var(--hx-blue-2));border-color:rgba(255,255,255,.2);box-shadow:0 6px 18px -6px rgba(47,111,224,.8)}
-.hc-ico{position:relative;z-index:1;flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;color:var(--hx-sky);background:#142035;border:1px solid var(--hx-line)}
-.hero-console .hc-ico{display:flex!important;align-items:center;justify-content:center;padding:0!important}
-.hero-console .hc-ico svg{width:20px!important;height:20px!important;display:block;margin:0!important;position:static!important}
-.hc-step.is-active .hc-ico{color:#fff;background:linear-gradient(180deg,var(--hx-blue),var(--hx-blue-2));border-color:rgba(255,255,255,.2);box-shadow:0 6px 18px -6px rgba(47,111,224,.8)}
-.hc-step{padding:.75rem .6rem!important}
-.hc-step strong{display:block;font-size:.98rem;font-weight:600;letter-spacing:-.005em;color:var(--hx-ink);margin:.2rem 0 .25rem}
-.hc-step span:not(.hc-num){display:block;font-size:.86rem;line-height:1.5;color:var(--hx-muted)}
-.hc-foot{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;padding:1rem .15rem 0;border-top:1px solid var(--hx-line)}
-.hc-foot-label{font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(222,231,243,.6)}
-.hc-stack{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0}
-.hc-stack li{font-size:.76rem;font-weight:500;color:var(--hx-ink);padding:.32rem .6rem;border-radius:7px;background:rgba(255,255,255,.05);border:1px solid var(--hx-line)}
-
 .price-card .cta-button{text-transform:none!important;letter-spacing:.03em!important}
 
-/* tablet and phone: single column, centered copy, console hidden to keep the page short */
+/* tablet and phone: centered copy */
 @media (max-width:1024px){
   .hero .hero-grid{grid-template-columns:1fr!important}
-  .hero-console{display:none}
   .hero .hero-copy{text-align:center;max-width:40rem;margin:0 auto}
   .hero h1.hero-headline,.hero .hero-copy > p.hero-lede.hero-lede{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
   .hero .hero-actions,.hero .hero-trust{justify-content:center!important}
@@ -3803,10 +3773,9 @@ header>*{position:relative;z-index:1}
   .hero .hero-trust li:last-child{flex-basis:100%;justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){
-  .hero h1.hero-headline,.hero .hero-copy > p.hero-lede.hero-lede,.hero .hero-actions,.hero .hero-trust,.hero-console,.hero .hero-pulse{animation:none!important}
+  .hero h1.hero-headline,.hero .hero-copy > p.hero-lede.hero-lede,.hero .hero-actions,.hero .hero-trust,.hero .hero-pulse{animation:none!important}
   .hero .hero-btn,.hero .hero-btn-icon{transition:none!important}
 }
-@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.hero-console{background:#0e1626}}
 </style>
 </head>
 <body>
@@ -3911,24 +3880,6 @@ header>*{position:relative;z-index:1}
                     <li><button type="button" id="dc-watch" class="hero-watch"><span class="hero-watch-icon" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M6 4.5v7l5.5-3.5z" fill="currentColor"/></svg></span>Watch the 9-second intro</button></li>
                 </ul>
             </div>
-
-            <aside class="hero-console" aria-label="What we solve">
-                <div class="hc-head">
-                    <span class="hc-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                    <span class="hc-title">solutions</span>
-                    <span class="hc-chip">Free assessment</span>
-                </div>
-                <ul class="hc-steps">
-                    <li class="hc-step is-active"><span class="hc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 18h10a4 4 0 0 0 .6-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 18zM12 15V9m0 0-2.5 2.5M12 9l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Migrate to AWS</strong><span>Servers and apps moved with minimal downtime, sized so the monthly bill matches real use.</span></div></li>
-                    <li class="hc-step"><span class="hc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6zM9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Microsoft 365, locked down</strong><span>Email, Teams and SharePoint set up with MFA, access controls and clean migrations.</span></div></li>
-                    <li class="hc-step"><span class="hc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zm0 0v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Backup and recovery</strong><span>Tested backups and a written recovery plan, so one bad day doesn&rsquo;t become a lost week.</span></div></li>
-                    <li class="hc-step"><span class="hc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 12a10 10 0 0 1 14 0M8 15a5.5 5.5 0 0 1 8 0M12 18.5h.01M2 9a14.5 14.5 0 0 1 20 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Networks that hold up</strong><span>Firewalls, VPN and Wi-Fi designed around how your office actually works.</span></div></li>
-                </ul>
-                <div class="hc-foot">
-                    <span class="hc-foot-label">Built on</span>
-                    <ul class="hc-stack"><li>AWS</li><li>Microsoft 365</li><li>VMware</li><li>Cisco</li></ul>
-                </div>
-            </aside>
 
             <div class="hero-visual" id="hero-visual" aria-hidden="true">
                 <div class="hv-stage">
