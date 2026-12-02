@@ -3765,12 +3765,16 @@ header>*{position:relative;z-index:1}
 .hc-chip{margin-left:auto;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#bff0d2;
   padding:.35rem .6rem;border-radius:999px;background:rgba(95,211,141,.12);border:1px solid rgba(95,211,141,.3)}
 .hc-steps{list-style:none;margin:0;padding:.6rem 0;position:relative}
-.hc-steps::before{content:"";position:absolute;left:22px;top:30px;bottom:30px;width:1px;background:linear-gradient(var(--hx-line),rgba(142,197,255,.5),var(--hx-line))}
 .hc-step{position:relative;display:flex;gap:1rem;align-items:flex-start;padding:.8rem .6rem;border-radius:12px}
 .hc-step.is-active{background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(142,197,255,.22)}
 .hc-num{position:relative;z-index:1;flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;
   font:600 .74rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--hx-ink);background:#162236;border:1px solid var(--hx-line)}
 .hc-step.is-active .hc-num{background:linear-gradient(180deg,var(--hx-blue),var(--hx-blue-2));border-color:rgba(255,255,255,.2);box-shadow:0 6px 18px -6px rgba(47,111,224,.8)}
+.hc-ico{position:relative;z-index:1;flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:10px;color:var(--hx-sky);background:#142035;border:1px solid var(--hx-line)}
+.hero-console .hc-ico{display:flex!important;align-items:center;justify-content:center;padding:0!important}
+.hero-console .hc-ico svg{width:20px!important;height:20px!important;display:block;margin:0!important;position:static!important}
+.hc-step.is-active .hc-ico{color:#fff;background:linear-gradient(180deg,var(--hx-blue),var(--hx-blue-2));border-color:rgba(255,255,255,.2);box-shadow:0 6px 18px -6px rgba(47,111,224,.8)}
+.hc-step{padding:.75rem .6rem!important}
 .hc-step strong{display:block;font-size:.98rem;font-weight:600;letter-spacing:-.005em;color:var(--hx-ink);margin:.2rem 0 .25rem}
 .hc-step span:not(.hc-num){display:block;font-size:.86rem;line-height:1.5;color:var(--hx-muted)}
 .hc-foot{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;padding:1rem .15rem 0;border-top:1px solid var(--hx-line)}
@@ -3908,19 +3912,20 @@ header>*{position:relative;z-index:1}
                 </ul>
             </div>
 
-            <aside class="hero-console" aria-label="How a support request works">
+            <aside class="hero-console" aria-label="What we solve">
                 <div class="hc-head">
                     <span class="hc-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-                    <span class="hc-title">support request</span>
-                    <span class="hc-chip">Same-day</span>
+                    <span class="hc-title">solutions</span>
+                    <span class="hc-chip">Free assessment</span>
                 </div>
-                <ol class="hc-steps">
-                    <li class="hc-step"><span class="hc-num">01</span><div><strong>Tell us what&rsquo;s wrong</strong><span>Call, book online, or start a remote session.</span></div></li>
-                    <li class="hc-step is-active"><span class="hc-num">02</span><div><strong>An engineer picks it up</strong><span>The same day, from the person who knows your setup.</span></div></li>
-                    <li class="hc-step"><span class="hc-num">03</span><div><strong>Fixed, remote or on site</strong><span>With a plain-language summary of what was done.</span></div></li>
-                </ol>
+                <ul class="hc-steps">
+                    <li class="hc-step is-active"><span class="hc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M7 18h10a4 4 0 0 0 .6-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 18zM12 15V9m0 0-2.5 2.5M12 9l2.5 2.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Migrate to AWS</strong><span>Servers and apps moved with minimal downtime, sized so the monthly bill matches real use.</span></div></li>
+                    <li class="hc-step"><span class="hc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6zM9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Microsoft 365, locked down</strong><span>Email, Teams and SharePoint set up with MFA, access controls and clean migrations.</span></div></li>
+                    <li class="hc-step"><span class="hc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 7c0-1.7 3.6-3 8-3s8 1.3 8 3-3.6 3-8 3-8-1.3-8-3zm0 0v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Backup and recovery</strong><span>Tested backups and a written recovery plan, so one bad day doesn&rsquo;t become a lost week.</span></div></li>
+                    <li class="hc-step"><span class="hc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 12a10 10 0 0 1 14 0M8 15a5.5 5.5 0 0 1 8 0M12 18.5h.01M2 9a14.5 14.5 0 0 1 20 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><strong>Networks that hold up</strong><span>Firewalls, VPN and Wi-Fi designed around how your office actually works.</span></div></li>
+                </ul>
                 <div class="hc-foot">
-                    <span class="hc-foot-label">Works with</span>
+                    <span class="hc-foot-label">Built on</span>
                     <ul class="hc-stack"><li>AWS</li><li>Microsoft 365</li><li>VMware</li><li>Cisco</li></ul>
                 </div>
             </aside>
