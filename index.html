@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Digital Culture IT Solutions | Bergen County IT Consulting</title>
-    <meta name="description" content="Bergen County, NJ IT consulting since 1999. Infrastructure, AWS &amp; cloud, migrations, web development and design, and 24/7 SMB support.">
+    <meta name="description" content="Bergen County, NJ IT consulting since 1999. Infrastructure, AWS &amp; cloud, migrations, web design and hosting, and same-day SMB support.">
     <meta name="keywords" content="IT consulting Bergen County, AWS consulting NJ, cloud migration, web development and design, managed IT services New Jersey">
     <meta name="author" content="Digital Culture IT Solutions">
     <meta name="robots" content="index, follow, max-image-preview:large">
@@ -22,9 +22,9 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Digital Culture IT Solutions">
     <meta property="og:title" content="Digital Culture IT Solutions | Bergen County NJ IT Consulting">
-    <meta property="og:description" content="Bergen County, NJ IT consulting since 1999. Infrastructure, AWS, cloud migrations, web development and design, and 24/7 support for small and mid-sized businesses.">
+    <meta property="og:description" content="Bergen County, NJ IT consulting since 1999. Infrastructure, AWS, cloud migrations, web development and design, and same-day support for small and mid-sized businesses.">
     <meta property="og:url" content="https://digitalcultureit.com/">
-    <meta property="og:image" content="https://digitalcultureit.com/og-image.png">
+    <meta property="og:image" content="https://digitalcultureit.com/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="Digital Culture IT Solutions — Bergen County, NJ IT Consulting">
@@ -33,8 +33,8 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Digital Culture IT Solutions | Bergen County NJ IT Consulting">
-    <meta name="twitter:description" content="Bergen County, NJ IT consulting since 1999. Infrastructure, AWS, cloud, web design, and 24/7 support.">
-    <meta name="twitter:image" content="https://digitalcultureit.com/og-image.png">
+    <meta name="twitter:description" content="Bergen County, NJ IT consulting since 1999. Infrastructure, AWS, cloud, web design, and same-day support.">
+    <meta name="twitter:image" content="https://digitalcultureit.com/og-image.jpg">
 
     <!-- JSON-LD: LocalBusiness -->
     <script type="application/ld+json">
@@ -44,7 +44,7 @@
       "@id": "https://digitalcultureit.com/#business",
       "name": "Digital Culture IT Solutions",
       "alternateName": "Digital Culture IT",
-      "description": "Infrastructure, cloud, and managed IT consulting for small and mid-sized businesses in Bergen County, NJ. AWS, VMware, Microsoft 365, web development and design, and 24/7 support.",
+      "description": "Infrastructure, cloud, and managed IT consulting for small and mid-sized businesses in Bergen County, NJ. AWS, VMware, Microsoft 365, web development and design, and same-day support.",
       "url": "https://digitalcultureit.com/",
       "telephone": "+1-551-236-4157",
       "email": "digitalcultureits@gmail.com",
@@ -63,21 +63,15 @@
       ],
       "serviceType": [
         "IT Infrastructure Consulting",
-        "Cloud Migration (AWS, Azure, GCP)",
+        "AWS Cloud Migration",
         "Managed IT Services",
         "Web Development and Design",
         "AI Business Assistant Setup and Automation",
         "Microsoft 365 Deployment",
         "VMware Consulting",
         "Network Architecture",
-        "24/7 IT Support"
+        "IT Help Desk and Troubleshooting"
       ],
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
-        "opens": "00:00",
-        "closes": "23:59"
-      },
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "5.0",
@@ -160,7 +154,7 @@
           "name": "How quickly can you respond to a critical outage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For critical system-down situations, our target response is under 60 minutes during business hours and under 2 hours after-hours. We monitor proactively so we often know about issues before you do."
+            "text": "For critical system-down situations, our target response is under 60 minutes during business hours and under 2 hours after-hours."
           }
         },
         {
@@ -204,15 +198,21 @@
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
 
-    <!-- Google Analytics 4 — TODO: replace G-XXXXXXXXXX with your real GA4 Measurement ID -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <!-- Google Analytics 4: paste your Measurement ID (G-...) into GA_ID below. Nothing loads until it is set. -->
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-XXXXXXXXXX', { anonymize_ip: true });
-      // Form-submit conversion event (fired by the success handler in the contact form script below)
-      window.dcitTrackFormSubmit = function(){ gtag('event', 'generate_lead', { event_category: 'contact', event_label: 'assessment_form' }); };
+      (function () {
+        var GA_ID = '';
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function(){ dataLayer.push(arguments); };
+        // Form-submit conversion event (fired by the success handler in the contact form script below)
+        window.dcitTrackFormSubmit = function(){ gtag('event', 'generate_lead', { event_category: 'contact', event_label: 'assessment_form' }); };
+        if (!/^G-[A-Z0-9]+$/.test(GA_ID)) return;
+        var s = document.createElement('script');
+        s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', GA_ID, { anonymize_ip: true });
+      })();
     </script>
     <script>
     // Always open at the top: no restored scroll position, and no stale "#contact" from history/bookmarks.
@@ -1507,13 +1507,11 @@
         .partner-logo.pl-aws,
         .partner-logo.pl-ms365,
         .partner-logo.pl-vmw,
-        .partner-logo.pl-gcp,
         .partner-logo.pl-cisco { color: rgba(255,255,255,0.85); border-color: rgba(66,133,244,0.35); }
 
         .partner-logo.pl-aws:hover,
         .partner-logo.pl-ms365:hover,
         .partner-logo.pl-vmw:hover,
-        .partner-logo.pl-gcp:hover,
         .partner-logo.pl-cisco:hover { color: #fff; background: rgba(66,133,244,0.15); border-color: #4285F4; box-shadow: 0 0 14px rgba(66,133,244,0.55), 0 0 4px rgba(66,133,244,0.8) inset; transform: translateY(-2px); }
 
         /* ── Process section ── */
@@ -3390,7 +3388,7 @@ a,button,summary,[role=button]{-webkit-tap-highlight-color:rgba(90,169,255,.25);
   /* rotating hero word must fit the screen (longest: CYBERSECURITY / INFRASTRUCTURE) */
   .hero .hero-copy .hero-sub,.hero #tw-word,.hero-sub,#tw-word{font-size:min(9.2vw,2.6rem)!important;letter-spacing:0!important;white-space:nowrap!important;max-width:100%}
   .hero .hero-copy{padding-left:max(1rem,env(safe-area-inset-left));padding-right:max(1rem,env(safe-area-inset-right))}
-  /* stat numerals: never clip ("99.9%") */
+  /* stat numerals: never clip */
   .stat-number{font-size:clamp(1.55rem,7.4vw,2.2rem)!important;white-space:nowrap;overflow:visible!important}
   .stat-item{padding-left:.6rem!important;padding-right:.6rem!important}
   /* tap targets >= 44px */
@@ -3680,6 +3678,105 @@ header>*{position:relative;z-index:1}
 .hamburger.open span{opacity:0!important;transform:none!important}
 .hamburger.open::after{opacity:1;transform:scale(1)}
 </style>
+<style id="landing-quick-wins">
+/* ── Premium hero (2026-12) ─────────────────────────────────────────────
+   One block, scoped to .hero, so it can be reviewed or reverted as a unit.
+   Tokens: ink #f4f7fb, muted text, blue action (#2f6fe0), lavender accent (--cyber-blue). */
+.hero{--hx-ink:#f4f7fb;--hx-muted:rgba(222,231,243,.78);--hx-line:rgba(255,255,255,.12);--hx-glass:rgba(13,19,32,.58);
+  --hx-blue:#2f6fe0;--hx-blue-2:#1f4fc4;--hx-accent:var(--cyber-blue,#c9bcff);--hx-sky:#8ec5ff;--hx-radius:14px}
+#dc-intro[hidden]{display:none}
+#dc-intro{transition:opacity .8s ease,visibility 0s linear 0s!important}
+#dc-intro.dc-hide{transition:opacity .8s ease,visibility 0s linear .8s!important}
+
+/* backdrop: fine grid + two soft glows, static (no animation cost) */
+.hero{isolation:isolate}
+.hero .hero-grid::before{content:"";position:absolute;inset:-12% -4% -18%;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(38% 46% at 22% 42%,rgba(47,111,224,.22),transparent 70%),
+    radial-gradient(26% 34% at 48% 62%,rgba(201,188,255,.12),transparent 72%),
+    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/56px 56px,
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/56px 56px;
+  -webkit-mask:radial-gradient(70% 70% at 45% 50%,#000 35%,transparent 80%);mask:radial-gradient(70% 70% at 45% 50%,#000 35%,transparent 80%)}
+.hero .hero-grid{grid-template-columns:minmax(0,1fr)!important;gap:0!important;align-items:center}
+.hero .hero-copy{max-width:46rem}
+.hero .hero-copy{top:0!important}
+
+/* eyebrow: glass pill with a status dot */
+.hero .hero-copy > p.hero-eyebrow.hero-eyebrow{display:inline-flex!important;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace!important;font-size:.8rem!important;font-weight:500!important;line-height:1.2!important;letter-spacing:.02em!important;text-transform:none!important;
+  color:var(--hx-muted)!important;padding:.6rem .95rem .6rem .8rem;margin:0 0 1.6rem!important;max-width:none!important;
+  background:rgba(255,255,255,.05);border:1px solid var(--hx-line);border-radius:999px;
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.hero .hero-eyebrow-place{display:inline-flex;align-items:center;gap:.6rem;color:var(--hx-muted)}
+.hero .hero-copy > p.hero-eyebrow.hero-eyebrow > span:not(.hero-pulse){color:var(--hx-ink)}
+.hero .hero-copy > p.hero-eyebrow.hero-eyebrow span{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'JetBrains Mono',monospace!important}
+.hero .hero-eyebrow-sep{width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.6}
+.hero .hero-pulse{position:relative;width:7px;height:7px;border-radius:50%;background:#5fd38d;box-shadow:0 0 0 0 rgba(95,211,141,.55);animation:hxPulse 2.6s ease-out infinite}
+@keyframes hxPulse{0%{box-shadow:0 0 0 0 rgba(95,211,141,.5)}70%{box-shadow:0 0 0 8px rgba(95,211,141,0)}100%{box-shadow:0 0 0 0 rgba(95,211,141,0)}}
+
+/* headline */
+.hero h1.hero-headline{font-weight:700!important;font-size:clamp(2.5rem,4.3vw,4.2rem)!important;line-height:1.03!important;letter-spacing:-.036em!important;
+  color:var(--hx-ink)!important;text-transform:none!important;text-align:left;margin:0 0 1.5rem!important;max-width:16ch;text-wrap:balance;
+  text-shadow:none!important;animation:hxRise .9s cubic-bezier(.16,1,.3,1) both}
+.hero h1.hero-headline em{font-style:normal;background:linear-gradient(100deg,var(--hx-sky) 0%,var(--hx-accent) 70%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--hx-accent)}
+.hero .hero-copy > p.hero-lede.hero-lede{font-size:clamp(1.05rem,1.3vw,1.22rem)!important;line-height:1.6!important;letter-spacing:0!important;
+  color:var(--hx-muted)!important;max-width:34rem!important;margin:0 0 2.2rem!important;text-align:left;animation:hxRise .9s .08s cubic-bezier(.16,1,.3,1) both}
+@keyframes hxRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* buttons */
+.hero .hero-actions{margin-top:0!important;gap:.85rem!important;animation:hxRise .9s .16s cubic-bezier(.16,1,.3,1) both}
+.hero .hero-actions .hero-btn{display:inline-flex!important;align-items:center;justify-content:center;gap:.6rem;min-height:54px;
+  padding:0 1.5rem!important;border-radius:12px!important;font-size:1rem!important;font-weight:600!important;letter-spacing:.005em!important;
+  text-transform:none!important;line-height:1!important;transform:none;animation:none!important;
+  transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease,border-color .2s ease!important}
+.hero .hero-actions .hero-btn-primary{color:#fff!important;border:1px solid rgba(255,255,255,.14)!important;
+  background:linear-gradient(180deg,var(--hx-blue) 0%,var(--hx-blue-2) 100%)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 12px 32px -12px rgba(47,111,224,.75)!important}
+.hero .hero-actions .hero-btn-primary:hover,.hero .hero-actions .hero-btn-primary:focus-visible{transform:translateY(-2px)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 18px 40px -14px rgba(47,111,224,.9)!important}
+.hero .hero-actions .hero-btn-ghost{color:var(--hx-ink)!important;background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.18)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.hero .hero-actions .hero-btn-ghost:hover,.hero .hero-actions .hero-btn-ghost:focus-visible{background:rgba(255,255,255,.11)!important;border-color:rgba(255,255,255,.32)!important;transform:translateY(-2px)!important}
+.hero .hero-actions .hero-btn:focus-visible{outline:2px solid var(--hx-sky)!important;outline-offset:3px}
+.hero .hero-btn-icon{width:18px;height:18px;flex:none;transition:transform .2s ease}
+.hero .hero-btn-primary:hover .hero-btn-icon{transform:translateX(3px)}
+
+/* trust row */
+.hero .hero-trust{list-style:none;display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;align-items:center!important;gap:.5rem 1.4rem;margin:1.6rem 0 0;padding:0;
+  font-size:.88rem;color:var(--hx-muted);animation:hxRise .9s .24s cubic-bezier(.16,1,.3,1) both}
+.hero .hero-trust li{display:inline-flex!important;align-items:center;gap:.45rem;margin:0!important;padding:0!important}
+.hero .hero-trust li > svg{width:15px;height:15px;color:#5fd38d;flex:none}
+.hero-watch{display:inline-flex;align-items:center;gap:.5rem;background:none;border:0;padding:.35rem 0;margin:0;font:inherit;color:var(--hx-ink);cursor:pointer;border-radius:6px}
+.hero-watch-icon{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06);transition:background .2s ease,border-color .2s ease}
+.hero-watch-icon svg{width:12px;height:12px;margin-left:1px}
+.hero-watch:hover .hero-watch-icon{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5)}
+.hero-watch:focus-visible{outline:2px solid var(--hx-sky);outline-offset:3px}
+
+.price-card .cta-button{text-transform:none!important;letter-spacing:.03em!important}
+
+/* tablet and phone: centered copy */
+@media (max-width:1024px){
+  .hero .hero-grid{grid-template-columns:1fr!important}
+  .hero .hero-copy{text-align:center;max-width:40rem;margin:0 auto}
+  .hero h1.hero-headline,.hero .hero-copy > p.hero-lede.hero-lede{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
+  .hero .hero-actions,.hero .hero-trust{justify-content:center!important}
+}
+@media (max-width:560px){
+  .hero .hero-copy > p.hero-eyebrow.hero-eyebrow{font-size:.78rem!important;gap:.55rem;padding:.55rem .95rem .55rem .8rem}
+  .hero .hero-eyebrow-place{display:none}
+  .hero h1.hero-headline{font-size:clamp(2.15rem,9.6vw,2.7rem)!important;max-width:12ch}
+  .hero .hero-copy > p.hero-lede.hero-lede{font-size:1.02rem!important;margin-bottom:1.8rem!important}
+  .hero .hero-actions{flex-direction:column!important;align-items:stretch!important}
+  .hero .hero-actions .hero-btn{width:100%}
+  .hero .hero-trust{gap:.4rem 1rem;font-size:.84rem}
+  .hero .hero-trust li:last-child{flex-basis:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero h1.hero-headline,.hero .hero-copy > p.hero-lede.hero-lede,.hero .hero-actions,.hero .hero-trust,.hero .hero-pulse{animation:none!important}
+  .hero .hero-btn,.hero .hero-btn-icon{transition:none!important}
+}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -3695,8 +3792,8 @@ header>*{position:relative;z-index:1}
   <div class="cine-bar top"></div><div class="cine-bar bot"></div>
 </div>
 
-<div id="dc-intro" aria-label="Digital Culture IT Solutions intro">
-  <video id="dc-intro-video" playsinline preload="auto" poster="dc-intro-poster.jpg">
+<div id="dc-intro" class="dc-hide" role="dialog" aria-modal="true" aria-label="Digital Culture IT Solutions intro video" hidden>
+  <video id="dc-intro-video" playsinline preload="none" poster="dc-intro-poster.jpg">
     <source src="dc-intro.mp4" type="video/mp4">
   </video>
   <button id="dc-sound" type="button" aria-pressed="false">Sound off</button>
@@ -3770,14 +3867,18 @@ header>*{position:relative;z-index:1}
         <div class="hero-shade" aria-hidden="true"></div>
         <div class="container hero-grid">
             <div class="hero-copy">
-                <p class="hero-sub" aria-hidden="true"><span id="tw-word">Infrastructure</span><span class="tw-cursor"></span></p>
-                <h1 class="hero-title">Digital Culture IT Solutions<span class="hdot"> &nbsp;·&nbsp; </span><em>Bergen County, NJ</em></h1>
-                <p>Empowering businesses with cutting-edge infrastructure, cloud services, web development, and comprehensive IT support. Your trusted partner in digital transformation.</p>
+                <p class="hero-eyebrow"><span class="hero-pulse" aria-hidden="true"></span><span>AWS Certified Solutions Architect</span><span class="hero-eyebrow-place"><span class="hero-eyebrow-sep" aria-hidden="true"></span>Bergen County, NJ</span></p>
+                <h1 class="hero-headline">IT support for Bergen County businesses, <em>same&nbsp;day.</em></h1>
+                <p class="hero-lede">Networks, Microsoft 365, cloud, websites and hosting for small and mid-sized businesses, backed by 25 years of enterprise IT engineering.</p>
                 <div class="hero-actions">
-                    <a href="#contact" class="cta-button"><span class="beam-track"></span>GET STARTED</a>
-                    <a href="#services" class="cta-button-outline">EXPLORE SERVICES</a>
+                    <a href="#contact" class="cta-button hero-btn hero-btn-primary">Book a free assessment<svg class="hero-btn-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    <a href="tel:+15512364157" class="cta-button-outline hero-btn hero-btn-ghost"><svg class="hero-btn-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6.6 3.5 8.4 7 7 8.4a9.5 9.5 0 0 0 4.6 4.6L13 11.6l3.5 1.8-.6 2.6a1.6 1.6 0 0 1-1.7 1.2A13 13 0 0 1 2.8 5.8 1.6 1.6 0 0 1 4 4.1z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Call (551) 236-4157</a>
                 </div>
-                <p class="hero-disclaimer">NO OBLIGATION &nbsp;·&nbsp; FREE ASSESSMENT</p>
+                <ul class="hero-trust">
+                    <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Free 30-minute call</li>
+                    <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>No obligation</li>
+                    <li><button type="button" id="dc-watch" class="hero-watch"><span class="hero-watch-icon" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M6 4.5v7l5.5-3.5z" fill="currentColor"/></svg></span>Watch the 9-second intro</button></li>
+                </ul>
             </div>
 
             <div class="hero-visual" id="hero-visual" aria-hidden="true">
@@ -3814,9 +3915,9 @@ header>*{position:relative;z-index:1}
                                         <rect x="12" y="32" width="68" height="82" rx="4" fill="#0c1d33" stroke="rgba(0,217,255,.18)" stroke-width=".7"/>
                                         <circle cx="46" cy="62" r="18" fill="none" stroke="rgba(0,217,255,.14)" stroke-width="4"/>
                                         <circle class="hv-arc" cx="46" cy="62" r="18" fill="none" stroke="#00d9ff" stroke-width="4" stroke-linecap="round" stroke-dasharray="108 113" transform="rotate(-90 46 62)"/>
-                                        <text x="46" y="64.4" font-size="6.4" font-weight="700" fill="#f0faff">24/7</text>
-                                        <text x="46" y="97" font-size="5" letter-spacing=".9" fill="#f0faff">MONITORING</text>
-                                        <text x="46" y="106" font-size="4" letter-spacing=".8" fill="#00d9ff" opacity=".8">ACTIVE</text>
+                                        <text x="46" y="64.4" font-size="6.4" font-weight="700" fill="#f0faff">FAST</text>
+                                        <text x="46" y="97" font-size="5" letter-spacing=".9" fill="#f0faff">RESPONSE</text>
+                                        <text x="46" y="106" font-size="4" letter-spacing=".8" fill="#00d9ff" opacity=".8">SAME DAY</text>
                                         <!-- card 2 -->
                                         <rect x="88" y="32" width="68" height="82" rx="4" fill="#0c1d33" stroke="rgba(0,217,255,.18)" stroke-width=".7"/>
                                         <circle cx="122" cy="62" r="18" fill="none" stroke="rgba(0,217,255,.14)" stroke-width="4"/>
@@ -3907,7 +4008,7 @@ header>*{position:relative;z-index:1}
 <rect x="12" y="32" width="72" height="156" rx="4" fill="#0c1d33" stroke="rgba(0,217,255,.18)" stroke-width=".7"/>
 <circle cx="48" cy="76" r="20" fill="none" stroke="rgba(0,217,255,.14)" stroke-width="5"/>
 <circle cx="48" cy="76" r="20" fill="none" stroke="#00d9ff" stroke-width="5" stroke-linecap="round" stroke-dasharray="96 126" transform="rotate(-90 48 76)"/>
-<text x="48" y="78.4" text-anchor="middle" font-family="Orbitron,sans-serif" font-size="6.4" font-weight="700" fill="#f0faff">24/7</text>
+<text x="48" y="78.4" text-anchor="middle" font-family="Orbitron,sans-serif" font-size="6.4" font-weight="700" fill="#f0faff">HELP</text>
 <g font-family="Orbitron,sans-serif" font-size="4.4" letter-spacing=".8" fill="#f0faff">
 <text x="22" y="122">REMOTE</text><rect x="22" y="126" width="52" height="3" rx="1.5" fill="rgba(0,217,255,.18)"/><rect x="22" y="126" width="44" height="3" rx="1.5" fill="#00d9ff"/>
 <text x="22" y="142">ONSITE</text><rect x="22" y="146" width="52" height="3" rx="1.5" fill="rgba(0,217,255,.18)"/><rect x="22" y="146" width="30" height="3" rx="1.5" fill="#4da3ff"/>
@@ -3986,20 +4087,20 @@ header>*{position:relative;z-index:1}
                         <li>Server builds and virtualization (VMware, Windows Server)</li>
                         <li>Microsoft 365 and Active Directory setup and management</li>
                         <li>Virtual desktop and remote-work environments</li>
-                        <li>Backup, recovery, and proactive monitoring</li>
+                        <li>Backup and disaster recovery setup</li>
                     </ul>
                 </div>
                 <!-- Cloud Services -->
                 <div class="service-card fade-in">
                     <div class="service-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" width="48" height="48" aria-hidden="true"><path d="M6.75 19.5a4.5 4.5 0 0 1-1.2-8.85 6 6 0 0 1 11.9 0 4.5 4.5 0 0 1-.2 8.85H6.75Z"/><line x1="9" y1="14.5" x2="9" y2="21.5"/><line x1="12" y1="12.5" x2="12" y2="21.5"/><line x1="15" y1="14.5" x2="15" y2="21.5"/><polyline points="7.5,20 9,21.5 10.5,20"/><polyline points="10.5,20 12,21.5 13.5,20"/><polyline points="13.5,20 15,21.5 16.5,20"/></svg></div>
-                    <h3>Cloud Services &amp; Engineering</h3>
-                    <p>Cloud engineering from design through day-to-day operations across AWS, Azure, and Google Cloud. We architect it, build it, move you there cleanly, and make sure the monthly bill matches what you're actually using.</p>
+                    <h3>AWS Cloud Services &amp; Engineering</h3>
+                    <p>AWS cloud engineering from design through day-to-day operations. We architect it, build it, move you there cleanly, and make sure the monthly bill matches what you're actually using.</p>
                     <ul class="service-points">
                         <li>Cloud architecture, landing zones, and secure network design</li>
-                        <li>Migrations and VMware-to-cloud moves with minimal downtime</li>
+                        <li>Migrations and VMware-to-AWS moves with minimal downtime</li>
                         <li>Infrastructure as code, automation, and repeatable deployments</li>
                         <li>Backup, disaster recovery, and high availability</li>
-                        <li>Cost review, rightsizing, and ongoing monitoring</li>
+                        <li>Cost reviews and rightsizing</li>
                     </ul>
                 </div>
                 <!-- Web Development and Design -->
@@ -4010,7 +4111,7 @@ header>*{position:relative;z-index:1}
                     <ul class="service-points">
                         <li>Custom design and responsive, mobile-first development</li>
                         <li>Business sites, online stores, and client portals</li>
-                        <li>Managed hosting with SSL, backups, and uptime monitoring</li>
+                        <li>Managed hosting with SSL and backups</li>
                         <li>Domains, business email, and DNS setup</li>
                         <li>Speed and SEO tuning, plus ongoing updates and support</li>
                     </ul>
@@ -4049,7 +4150,7 @@ header>*{position:relative;z-index:1}
                 <div class="service-card secondary-card fade-in">
                     <div class="service-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" width="36" height="36" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3Z"/><path d="M12 21v1.5"/><path d="M9 22.5h6"/></svg></div>
                     <h3>IT Support</h3>
-                    <p>Proactive monitoring and rapid-response troubleshooting. We catch problems before your team notices them.</p>
+                    <p>Help desk and hands-on troubleshooting, remote or on site. Call or start a remote session and we get to work on the problem the same day.</p>
                 </div>
                 <!-- Office Support -->
                 <div class="service-card secondary-card fade-in">
@@ -4089,7 +4190,7 @@ header>*{position:relative;z-index:1}
                     <span class="step-number">04</span>
                     <div class="step-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="36" height="36" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z"/></svg></div>
                     <h3>Support</h3>
-                    <p>Ongoing 24/7 monitoring, proactive maintenance, and rapid-response support so your systems stay healthy long-term.</p>
+                    <p>Same-day help desk and troubleshooting whenever something breaks, remote or on site, from the people who built your setup.</p>
                 </div>
             </div>
         </div>
@@ -4101,20 +4202,20 @@ header>*{position:relative;z-index:1}
         <div class="container">
             <div class="stats-grid">
                 <div class="stat-item">
+                    <div class="stat-number" data-count="25" data-suffix="+">25+</div>
+                    <div class="stat-label">Years in Enterprise IT</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">AWS</div>
+                    <div class="stat-label">Certified Solutions Architect</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">NJ</div>
+                    <div class="stat-label">Local, Same-Day Response</div>
+                </div>
+                <div class="stat-item">
                     <div class="stat-number" data-count="500" data-suffix="+">500+</div>
                     <div class="stat-label">Projects Completed</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" data-count="99.9" data-suffix="%">99.9%</div>
-                    <div class="stat-label">Uptime Guarantee</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" data-count="24" data-suffix="/7">24/7</div>
-                    <div class="stat-label">Support Available</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" data-count="25" data-suffix="+">25+</div>
-                    <div class="stat-label">Years Experience</div>
                 </div>
             </div>
         </div>
@@ -4201,7 +4302,7 @@ header>*{position:relative;z-index:1}
                         <li>Applies to standard business-hours rates</li>
                         <li>Valid 12 months from purchase</li>
                     </ul>
-                    <a href="#contact" class="cta-button">GET STARTED</a>
+                    <a href="#contact" class="cta-button">Choose this block</a>
                 </div>
 
                 <div class="price-card featured fade-in">
@@ -4216,7 +4317,7 @@ header>*{position:relative;z-index:1}
                         <li>Applies to standard business-hours rates</li>
                         <li>Valid 12 months &mdash; unused hours roll over once with renewal</li>
                     </ul>
-                    <a href="#contact" class="cta-button">GET STARTED</a>
+                    <a href="#contact" class="cta-button">Choose this block</a>
                 </div>
 
                 <div class="price-card fade-in">
@@ -4230,7 +4331,7 @@ header>*{position:relative;z-index:1}
                         <li>Applies to standard business-hours rates</li>
                         <li>Valid 12 months &mdash; unused hours roll over once with renewal</li>
                     </ul>
-                    <a href="#contact" class="cta-button">GET STARTED</a>
+                    <a href="#contact" class="cta-button">Choose this block</a>
                 </div>
 
             </div>
@@ -4298,7 +4399,7 @@ header>*{position:relative;z-index:1}
                         How quickly can you respond to a critical outage?
                         <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" width="20" height="20" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
                     </button>
-                    <div class="faq-a"><p>For critical system-down situations, our target response is under 60 minutes during business hours and under 2 hours after-hours. We monitor proactively so we often know about issues before you do.</p></div>
+                    <div class="faq-a"><p>For critical system-down situations, our target response is under 60 minutes during business hours and under 2 hours after-hours.</p></div>
                 </div>
                 <div class="faq-item">
                     <button class="faq-q" aria-expanded="false">
@@ -4426,7 +4527,7 @@ header>*{position:relative;z-index:1}
             <div class="footer-main">
                 <div class="footer-brand">
                     <div class="footer-logo">DIGITAL CULTURE</div>
-                    <p>Bergen County's trusted IT partner — infrastructure, cloud, security, and 24/7 support for small and mid-sized businesses since 1999.</p>
+                    <p>Bergen County's trusted IT partner — infrastructure, cloud, security, and same-day support for small and mid-sized businesses since 1999.</p>
                     <div class="footer-social">
                         <a href="https://github.com/estarobi50" target="_blank" rel="noopener" aria-label="GitHub">
                             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
@@ -5059,7 +5160,7 @@ header>*{position:relative;z-index:1}
         log: [
             { time: '08:42:17', level: 'ok',   msg: 'Backup completed — 3.2 GB transferred' },
             { time: '09:11:03', level: 'info',  msg: 'SSL cert renewed (90d) digitalcultureit.com' },
-            { time: '10:05:55', level: 'ok',   msg: 'All 6 nodes healthy — uptime 99.97%' },
+            { time: '10:05:55', level: 'ok',   msg: 'All 6 nodes healthy' },
             { time: '11:30:01', level: 'warn',  msg: 'Disk /dev/sda1 at 81% capacity' },
             { time: '12:00:00', level: 'ok',   msg: 'Cron: zero-downtime deploy finished' },
             { time: '13:17:44', level: 'info',  msg: 'Firewall rules updated — 4 rules added' },
@@ -5068,7 +5169,7 @@ header>*{position:relative;z-index:1}
             { time: '15:33:09', level: 'ok',   msg: 'RDP session closed — audit event logged' },
             { time: '16:07:52', level: 'info',  msg: 'VPN tunnel re-keyed successfully' },
             { time: '17:45:00', level: 'ok',   msg: 'HIPAA audit check — 0 violations found' },
-            { time: '18:00:01', level: 'info',  msg: 'Monitoring heartbeat OK — response 12 ms' },
+            { time: '18:00:01', level: 'info',  msg: 'Help desk ticket resolved — same day' },
         ],
         box: [
             'nslookup digitalcultureit.com', 'ipconfig /flushdns',
@@ -5406,52 +5507,56 @@ header>*{position:relative;z-index:1}
 </script>
 <script>
 (function () {
+  // Intro video is opt-in: it plays only when the visitor presses "Watch the intro".
   var el = document.getElementById('dc-intro');
   var v = document.getElementById('dc-intro-video');
-  var root = document.documentElement;
-  var seen = false;
-  try { seen = sessionStorage.getItem('dcIntroSeen') === '1'; } catch (e) {}
-  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (seen || reduce) { el.remove(); return; }       // once per visit; skipped for reduced-motion users
-
-  root.classList.add('dc-lock');
-  var done = false;
-  function finish() {
-    if (done) return; done = true;
-    try { sessionStorage.setItem('dcIntroSeen', '1'); } catch (e) {}
-    el.classList.add('dc-hide');
-    root.classList.remove('dc-lock');
-    setTimeout(function () { el.remove(); }, 900);
-  }
-  v.addEventListener('ended', finish);
-  v.addEventListener('error', finish);
-  document.getElementById('dc-skip').addEventListener('click', finish);
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') finish(); });
+  var openBtn = document.getElementById('dc-watch');
+  var skip = document.getElementById('dc-skip');
   var snd = document.getElementById('dc-sound');
+  var root = document.documentElement;
+  if (!el || !v || !openBtn) return;
+  var timer = null;
+
   function paint() {
     snd.textContent = v.muted ? 'Sound off' : 'Sound on';
     snd.setAttribute('aria-pressed', String(!v.muted));
   }
-  snd.addEventListener('click', function (e) { e.stopPropagation(); v.muted = !v.muted; paint(); });
-  setTimeout(finish, 12000);                           // hard safety timeout
-
-  // Sound on by default. Browsers block unmuted autoplay until the visitor interacts,
-  // so if that happens, start muted and switch sound on at the first click/key/touch/scroll.
-  v.muted = false;
-  var p = v.play();
-  function startMuted() {
-    v.muted = true; paint();
-    var q = v.play();
-    if (q && q.catch) q.catch(finish);                 // even muted autoplay blocked -> straight to the site
-    var evs = ['pointerdown', 'keydown', 'touchstart', 'wheel'];
-    function wake(ev) {
-      if (ev && ev.key === 'Escape') return;
-      v.muted = false; paint();
-      evs.forEach(function (n) { window.removeEventListener(n, wake, true); });
+  function onKey(e) {
+    if (e.key === 'Escape') { close(); return; }
+    if (e.key === 'Tab') {                       // keep focus inside the dialog
+      var f = [snd, skip], i = f.indexOf(document.activeElement);
+      e.preventDefault(); f[(i + (e.shiftKey ? f.length - 1 : 1)) % f.length].focus();
     }
-    evs.forEach(function (n) { window.addEventListener(n, wake, true); });
   }
-  if (p && p.then) { p.then(paint, startMuted); } else { paint(); }
+  function close() {
+    if (el.hidden) return;
+    clearTimeout(timer);
+    v.pause();
+    el.classList.add('dc-hide');
+    root.classList.remove('dc-lock');
+    document.removeEventListener('keydown', onKey);
+    setTimeout(function () { el.hidden = true; }, 800);
+    openBtn.focus();
+  }
+  function open() {
+    el.hidden = false;
+    void el.offsetWidth;                         // let the fade-in transition run
+    el.classList.remove('dc-hide');
+    root.classList.add('dc-lock');
+    document.addEventListener('keydown', onKey);
+    try { v.currentTime = 0; } catch (e) {}
+    v.muted = false;                             // the click is a user gesture, so sound is allowed
+    var p = v.play();
+    if (p && p.catch) p.catch(function () { v.muted = true; paint(); v.play().catch(close); });
+    paint();
+    skip.focus();
+    timer = setTimeout(close, 12000);            // safety net
+  }
+  openBtn.addEventListener('click', open);
+  v.addEventListener('ended', close);
+  v.addEventListener('error', close);
+  skip.addEventListener('click', close);
+  snd.addEventListener('click', function (e) { e.stopPropagation(); v.muted = !v.muted; paint(); });
 })();
 </script>
 
