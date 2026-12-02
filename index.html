@@ -3679,39 +3679,128 @@ header>*{position:relative;z-index:1}
 .hamburger.open::after{opacity:1;transform:scale(1)}
 </style>
 <style id="landing-quick-wins">
-/* Landing quick wins (2026-12): intro is opt-in, promise-led hero, clear actions.
-   One block, scoped to the hero, so it can be reviewed and reverted as a unit. */
+/* ── Premium hero (2026-12) ─────────────────────────────────────────────
+   One block, scoped to .hero, so it can be reviewed or reverted as a unit.
+   Tokens: ink #f4f7fb, muted text, blue action (#2f6fe0), lavender accent (--cyber-blue). */
+.hero{--hx-ink:#f4f7fb;--hx-muted:rgba(222,231,243,.78);--hx-line:rgba(255,255,255,.12);--hx-glass:rgba(13,19,32,.58);
+  --hx-blue:#2f6fe0;--hx-blue-2:#1f4fc4;--hx-accent:var(--cyber-blue,#c9bcff);--hx-sky:#8ec5ff;--hx-radius:14px}
 #dc-intro[hidden]{display:none}
 #dc-intro{transition:opacity .8s ease,visibility 0s linear 0s!important}
 #dc-intro.dc-hide{transition:opacity .8s ease,visibility 0s linear .8s!important}
-.hero .hero-copy > p.hero-eyebrow.hero-eyebrow{font-family:'Manrope','Rajdhani',system-ui,sans-serif!important;font-weight:700!important;font-size:clamp(.78rem,1vw,.92rem)!important;
-  line-height:1.5!important;letter-spacing:.16em!important;text-transform:uppercase!important;color:rgba(240,250,255,.82)!important;margin:0 0 1.1rem!important;text-align:left;max-width:none!important}
-.hero .hero-copy .hero-eyebrow-place{color:var(--cyber-blue,#00d9ff)}
-.hero h1.hero-headline{font-family:'Manrope',system-ui,sans-serif;font-weight:800;font-size:clamp(2.3rem,4.3vw,4.1rem);
-  line-height:1.06;letter-spacing:-.025em;color:#fff;text-transform:none;text-align:left;margin:0 0 1.4rem;max-width:15ch;
-  text-wrap:balance;text-shadow:0 4px 30px rgba(0,0,0,.55);animation:fadeInUp .9s ease-out both}
-.hero h1.hero-headline em{font-style:normal;color:var(--cyber-blue,#00d9ff)}
-.hero .hero-copy > p.hero-lede.hero-lede{font-size:clamp(1.08rem,1.35vw,1.28rem)!important;line-height:1.55!important;color:rgba(240,250,255,.88)!important;
-  max-width:36rem!important;margin:0 0 2rem!important;text-align:left}
-.hero .hero-actions .cta-button,.hero .hero-actions .cta-button-outline{text-transform:none!important;letter-spacing:.02em!important;font-size:1.05rem!important}
-.hero .hero-copy .hero-disclaimer{text-transform:none!important;letter-spacing:.04em!important;font-size:.85rem!important;color:rgba(240,250,255,.72)!important}
-.hero-watch{background:none;border:0;padding:.5rem 0;margin:0;font:inherit;color:var(--cyber-blue,#00d9ff);cursor:pointer;
-  text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
-.hero-watch:hover{text-decoration-thickness:2px}
-.hero-watch:focus-visible{outline:2px solid var(--cyber-blue,#00d9ff);outline-offset:3px;border-radius:2px}
+
+/* backdrop: fine grid + two soft glows, static (no animation cost) */
+.hero{isolation:isolate}
+.hero .hero-grid::before{content:"";position:absolute;inset:-12% -4% -18%;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(38% 46% at 22% 42%,rgba(47,111,224,.22),transparent 70%),
+    radial-gradient(30% 40% at 78% 50%,rgba(201,188,255,.16),transparent 72%),
+    linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/56px 56px,
+    linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/56px 56px;
+  -webkit-mask:radial-gradient(70% 70% at 45% 50%,#000 35%,transparent 80%);mask:radial-gradient(70% 70% at 45% 50%,#000 35%,transparent 80%)}
+.hero .hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr)!important;gap:clamp(2.5rem,5vw,5rem)!important;align-items:center}
+.hero .hero-copy{top:0!important}
+
+/* eyebrow: glass pill with a status dot */
+.hero .hero-copy > p.hero-eyebrow.hero-eyebrow{display:inline-flex!important;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.74rem!important;font-weight:600!important;line-height:1!important;letter-spacing:.14em!important;text-transform:uppercase!important;
+  color:var(--hx-muted)!important;padding:.6rem .95rem .6rem .8rem;margin:0 0 1.6rem!important;max-width:none!important;
+  background:rgba(255,255,255,.05);border:1px solid var(--hx-line);border-radius:999px;
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.hero .hero-eyebrow-place{color:var(--hx-ink)}
+.hero .hero-eyebrow-sep{width:3px;height:3px;border-radius:50%;background:currentColor;opacity:.6}
+.hero .hero-pulse{position:relative;width:7px;height:7px;border-radius:50%;background:#5fd38d;box-shadow:0 0 0 0 rgba(95,211,141,.55);animation:hxPulse 2.6s ease-out infinite}
+@keyframes hxPulse{0%{box-shadow:0 0 0 0 rgba(95,211,141,.5)}70%{box-shadow:0 0 0 8px rgba(95,211,141,0)}100%{box-shadow:0 0 0 0 rgba(95,211,141,0)}}
+
+/* headline */
+.hero h1.hero-headline{font-weight:700!important;font-size:clamp(2.5rem,4.3vw,4.2rem)!important;line-height:1.03!important;letter-spacing:-.036em!important;
+  color:var(--hx-ink)!important;text-transform:none!important;text-align:left;margin:0 0 1.5rem!important;max-width:16ch;text-wrap:balance;
+  text-shadow:none!important;animation:hxRise .9s cubic-bezier(.16,1,.3,1) both}
+.hero h1.hero-headline em{font-style:normal;background:linear-gradient(100deg,var(--hx-sky) 0%,var(--hx-accent) 70%);
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:var(--hx-accent)}
+.hero .hero-copy > p.hero-lede.hero-lede{font-size:clamp(1.05rem,1.3vw,1.22rem)!important;line-height:1.6!important;letter-spacing:0!important;
+  color:var(--hx-muted)!important;max-width:34rem!important;margin:0 0 2.2rem!important;text-align:left;animation:hxRise .9s .08s cubic-bezier(.16,1,.3,1) both}
+@keyframes hxRise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* buttons */
+.hero .hero-actions{margin-top:0!important;gap:.85rem!important;animation:hxRise .9s .16s cubic-bezier(.16,1,.3,1) both}
+.hero .hero-actions .hero-btn{display:inline-flex!important;align-items:center;justify-content:center;gap:.6rem;min-height:54px;
+  padding:0 1.5rem!important;border-radius:12px!important;font-size:1rem!important;font-weight:600!important;letter-spacing:.005em!important;
+  text-transform:none!important;line-height:1!important;transform:none;animation:none!important;
+  transition:transform .2s ease,box-shadow .2s ease,background-color .2s ease,border-color .2s ease!important}
+.hero .hero-actions .hero-btn-primary{color:#fff!important;border:1px solid rgba(255,255,255,.14)!important;
+  background:linear-gradient(180deg,var(--hx-blue) 0%,var(--hx-blue-2) 100%)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 12px 32px -12px rgba(47,111,224,.75)!important}
+.hero .hero-actions .hero-btn-primary:hover,.hero .hero-actions .hero-btn-primary:focus-visible{transform:translateY(-2px)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.26),0 18px 40px -14px rgba(47,111,224,.9)!important}
+.hero .hero-actions .hero-btn-ghost{color:var(--hx-ink)!important;background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.18)!important;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.hero .hero-actions .hero-btn-ghost:hover,.hero .hero-actions .hero-btn-ghost:focus-visible{background:rgba(255,255,255,.11)!important;border-color:rgba(255,255,255,.32)!important;transform:translateY(-2px)!important}
+.hero .hero-actions .hero-btn:focus-visible{outline:2px solid var(--hx-sky)!important;outline-offset:3px}
+.hero .hero-btn-icon{width:18px;height:18px;flex:none;transition:transform .2s ease}
+.hero .hero-btn-primary:hover .hero-btn-icon{transform:translateX(3px)}
+
+/* trust row */
+.hero .hero-trust{list-style:none;display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;align-items:center!important;gap:.5rem 1.4rem;margin:1.6rem 0 0;padding:0;
+  font-size:.88rem;color:var(--hx-muted);animation:hxRise .9s .24s cubic-bezier(.16,1,.3,1) both}
+.hero .hero-trust li{display:inline-flex!important;align-items:center;gap:.45rem;margin:0!important;padding:0!important}
+.hero .hero-trust li > svg{width:15px;height:15px;color:#5fd38d;flex:none}
+.hero-watch{display:inline-flex;align-items:center;gap:.5rem;background:none;border:0;padding:.35rem 0;margin:0;font:inherit;color:var(--hx-ink);cursor:pointer;border-radius:6px}
+.hero-watch-icon{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06);transition:background .2s ease,border-color .2s ease}
+.hero-watch-icon svg{width:12px;height:12px;margin-left:1px}
+.hero-watch:hover .hero-watch-icon{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5)}
+.hero-watch:focus-visible{outline:2px solid var(--hx-sky);outline-offset:3px}
+
+/* console card (desktop) */
+.hero-console{position:relative;align-self:center;justify-self:end;width:100%;max-width:440px;padding:1.25rem 1.25rem 1.1rem;
+  color:var(--hx-ink);background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02)),var(--hx-glass);
+  border:1px solid var(--hx-line);border-radius:20px;-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);
+  box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 40px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(0,0,0,.2);
+  animation:hxRise 1s .3s cubic-bezier(.16,1,.3,1) both}
+.hero-console::before{content:"";position:absolute;left:24px;right:24px;top:-1px;height:1px;background:linear-gradient(90deg,transparent,rgba(142,197,255,.7),transparent)}
+.hc-head{display:flex;align-items:center;gap:.7rem;padding:0 .15rem 1rem;border-bottom:1px solid var(--hx-line)}
+.hc-dots{display:inline-flex;gap:5px}.hc-dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.18)}
+.hc-title{font:500 .78rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.04em;color:var(--hx-muted)}
+.hc-chip{margin-left:auto;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#bff0d2;
+  padding:.35rem .6rem;border-radius:999px;background:rgba(95,211,141,.12);border:1px solid rgba(95,211,141,.3)}
+.hc-steps{list-style:none;margin:0;padding:.6rem 0;position:relative}
+.hc-steps::before{content:"";position:absolute;left:22px;top:30px;bottom:30px;width:1px;background:linear-gradient(var(--hx-line),rgba(142,197,255,.5),var(--hx-line))}
+.hc-step{position:relative;display:flex;gap:1rem;align-items:flex-start;padding:.8rem .6rem;border-radius:12px}
+.hc-step.is-active{background:rgba(255,255,255,.05);box-shadow:inset 0 0 0 1px rgba(142,197,255,.22)}
+.hc-num{position:relative;z-index:1;flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;
+  font:600 .74rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--hx-ink);background:#162236;border:1px solid var(--hx-line)}
+.hc-step.is-active .hc-num{background:linear-gradient(180deg,var(--hx-blue),var(--hx-blue-2));border-color:rgba(255,255,255,.2);box-shadow:0 6px 18px -6px rgba(47,111,224,.8)}
+.hc-step strong{display:block;font-size:.98rem;font-weight:600;letter-spacing:-.005em;color:var(--hx-ink);margin:.2rem 0 .25rem}
+.hc-step span:not(.hc-num){display:block;font-size:.86rem;line-height:1.5;color:var(--hx-muted)}
+.hc-foot{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;padding:1rem .15rem 0;border-top:1px solid var(--hx-line)}
+.hc-foot-label{font-size:.7rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(222,231,243,.6)}
+.hc-stack{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem;margin:0;padding:0}
+.hc-stack li{font-size:.76rem;font-weight:500;color:var(--hx-ink);padding:.32rem .6rem;border-radius:7px;background:rgba(255,255,255,.05);border:1px solid var(--hx-line)}
+
 .price-card .cta-button{text-transform:none!important;letter-spacing:.03em!important}
-@media (max-width:768px){
-  .hero .hero-copy .hero-eyebrow,.hero h1.hero-headline,.hero .hero-copy > p.hero-lede,.hero .hero-copy .hero-disclaimer{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
-  .hero .hero-copy > p.hero-eyebrow.hero-eyebrow{font-size:.74rem!important;letter-spacing:.1em!important;line-height:1.7!important}
-  .hero .hero-copy .hero-eyebrow-place{display:block}
-  .hero .hero-copy .hero-eyebrow > span[aria-hidden]{display:none}
-  .hero h1.hero-headline{font-size:clamp(2rem,9vw,2.6rem);max-width:13ch}
-  .hero .hero-copy > p.hero-lede.hero-lede{font-size:1.05rem!important}
-  .hero .hero-copy .hero-disclaimer{line-height:1.9}
-  .hero .hero-copy .hero-disclaimer > span[aria-hidden]:last-of-type{display:none}
-  .hero-watch{display:block;margin:.25rem auto 0}
+
+/* tablet and phone: single column, centered copy, console hidden to keep the page short */
+@media (max-width:1024px){
+  .hero .hero-grid{grid-template-columns:1fr!important}
+  .hero-console{display:none}
+  .hero .hero-copy{text-align:center;max-width:40rem;margin:0 auto}
+  .hero h1.hero-headline,.hero .hero-copy > p.hero-lede.hero-lede{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
+  .hero .hero-actions,.hero .hero-trust{justify-content:center!important}
 }
-@media (prefers-reduced-motion:reduce){.hero h1.hero-headline{animation:none}}
+@media (max-width:560px){
+  .hero .hero-copy > p.hero-eyebrow.hero-eyebrow{font-size:.7rem!important;letter-spacing:.12em!important;gap:.55rem;padding:.55rem .9rem .55rem .8rem}
+  .hero .hero-eyebrow-brand,.hero .hero-eyebrow-sep{display:none}
+  .hero h1.hero-headline{font-size:clamp(2.15rem,9.6vw,2.7rem)!important;max-width:12ch}
+  .hero .hero-copy > p.hero-lede.hero-lede{font-size:1.02rem!important;margin-bottom:1.8rem!important}
+  .hero .hero-actions{flex-direction:column!important;align-items:stretch!important}
+  .hero .hero-actions .hero-btn{width:100%}
+  .hero .hero-trust{gap:.4rem 1rem;font-size:.84rem}
+  .hero .hero-trust li:last-child{flex-basis:100%;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  .hero h1.hero-headline,.hero .hero-copy > p.hero-lede.hero-lede,.hero .hero-actions,.hero .hero-trust,.hero-console,.hero .hero-pulse{animation:none!important}
+  .hero .hero-btn,.hero .hero-btn-icon{transition:none!important}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.hero-console{background:#0e1626}}
 </style>
 </head>
 <body>
@@ -3803,15 +3892,36 @@ header>*{position:relative;z-index:1}
         <div class="hero-shade" aria-hidden="true"></div>
         <div class="container hero-grid">
             <div class="hero-copy">
-                <p class="hero-eyebrow">Digital Culture IT Solutions<span aria-hidden="true"> · </span><span class="hero-eyebrow-place">Bergen County, NJ</span></p>
+                <p class="hero-eyebrow"><span class="hero-pulse" aria-hidden="true"></span><span class="hero-eyebrow-brand">Digital Culture IT Solutions</span><span class="hero-eyebrow-sep" aria-hidden="true"></span><span class="hero-eyebrow-place">Bergen County, NJ</span></p>
                 <h1 class="hero-headline">IT support for Bergen County businesses, <em>same&nbsp;day.</em></h1>
                 <p class="hero-lede">Networks, Microsoft 365, cloud, websites and hosting for small and mid-sized businesses, handled by an AWS Certified Solutions Architect with 25 years in enterprise IT.</p>
                 <div class="hero-actions">
-                    <a href="#contact" class="cta-button"><span class="beam-track"></span>Book a free assessment</a>
-                    <a href="tel:+15512364157" class="cta-button-outline">Call (551) 236-4157</a>
+                    <a href="#contact" class="cta-button hero-btn hero-btn-primary">Book a free assessment<svg class="hero-btn-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h11M11 5l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+                    <a href="tel:+15512364157" class="cta-button-outline hero-btn hero-btn-ghost"><svg class="hero-btn-icon" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M6.6 3.5 8.4 7 7 8.4a9.5 9.5 0 0 0 4.6 4.6L13 11.6l3.5 1.8-.6 2.6a1.6 1.6 0 0 1-1.7 1.2A13 13 0 0 1 2.8 5.8 1.6 1.6 0 0 1 4 4.1z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>Call (551) 236-4157</a>
                 </div>
-                <p class="hero-disclaimer">Free 30-minute call<span aria-hidden="true"> · </span>No obligation<span aria-hidden="true"> · </span><button type="button" id="dc-watch" class="hero-watch">&#9654; Watch the 9-second intro</button></p>
+                <ul class="hero-trust">
+                    <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Free 30-minute call</li>
+                    <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>No obligation</li>
+                    <li><button type="button" id="dc-watch" class="hero-watch"><span class="hero-watch-icon" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M6 4.5v7l5.5-3.5z" fill="currentColor"/></svg></span>Watch the 9-second intro</button></li>
+                </ul>
             </div>
+
+            <aside class="hero-console" aria-label="How a support request works">
+                <div class="hc-head">
+                    <span class="hc-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                    <span class="hc-title">support request</span>
+                    <span class="hc-chip">Same-day</span>
+                </div>
+                <ol class="hc-steps">
+                    <li class="hc-step"><span class="hc-num">01</span><div><strong>Tell us what&rsquo;s wrong</strong><span>Call, book online, or start a remote session.</span></div></li>
+                    <li class="hc-step is-active"><span class="hc-num">02</span><div><strong>An engineer picks it up</strong><span>The same day, from the person who knows your setup.</span></div></li>
+                    <li class="hc-step"><span class="hc-num">03</span><div><strong>Fixed, remote or on site</strong><span>With a plain-language summary of what was done.</span></div></li>
+                </ol>
+                <div class="hc-foot">
+                    <span class="hc-foot-label">Works with</span>
+                    <ul class="hc-stack"><li>AWS</li><li>Microsoft 365</li><li>VMware</li><li>Cisco</li></ul>
+                </div>
+            </aside>
 
             <div class="hero-visual" id="hero-visual" aria-hidden="true">
                 <div class="hv-stage">
