@@ -44,7 +44,7 @@
       "@id": "https://digitalcultureit.com/#business",
       "name": "Digital Culture IT Solutions",
       "alternateName": "Digital Culture IT",
-      "description": "Enterprise-grade IT for small and mid-sized businesses in Bergen County, NJ: networks, AWS cloud, VMware, Microsoft 365, custom web app development, website design and hosting, with same-day support.",
+      "description": "Digital Culture IT Solutions is a founder-led IT support and AWS cloud consulting firm in Bergen County, NJ, serving small and mid-sized businesses (2 to 200 users) since 1999. Services: same-day help desk and troubleshooting (remote or on site), networks, Microsoft 365, AWS cloud and migrations, VMware, custom web app development, website design and hosting, and AI assistant setup. Hourly pricing with no retainer.",
       "url": "https://digitalcultureit.com/",
       "telephone": "+1-551-236-4157",
       "email": "digitalcultureits@gmail.com",
@@ -52,8 +52,28 @@
       "foundingDate": "1999",
       "logo": "https://digitalcultureit.com/og-image.jpg",
       "image": "https://digitalcultureit.com/og-image.jpg",
-      "founder": { "@id": "https://digitalcultureit.com/#founder" },
-      "knowsAbout": ["IT support", "Network architecture", "Microsoft 365", "AWS cloud", "VMware", "Custom web applications", "Website design and hosting"],
+      "founder": {
+        "@id": "https://digitalcultureit.com/#founder"
+      },
+      "knowsAbout": [
+        "IT support",
+        "Help desk and troubleshooting",
+        "Network architecture",
+        "Firewalls and VPN",
+        "Microsoft 365",
+        "Active Directory",
+        "AWS cloud",
+        "AWS migration",
+        "VMware",
+        "VMware to AWS migration",
+        "Backup and disaster recovery",
+        "SAN and NAS storage",
+        "Healthcare IT",
+        "HIPAA-aware IT",
+        "Custom web applications",
+        "Website design and hosting",
+        "AI assistants for small business"
+      ],
       "address": {
         "@type": "PostalAddress",
         "addressRegion": "NJ",
@@ -61,9 +81,34 @@
         "addressCountry": "US"
       },
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "Bergen County, NJ" },
-        { "@type": "State", "name": "New Jersey" },
-        { "@type": "State", "name": "New York" }
+        {
+          "@type": "AdministrativeArea",
+          "name": "Bergen County, NJ"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Passaic County, NJ"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Essex County, NJ"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Hudson County, NJ"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Morris County, NJ"
+        },
+        {
+          "@type": "State",
+          "name": "New Jersey"
+        },
+        {
+          "@type": "State",
+          "name": "New York"
+        }
       ],
       "serviceType": [
         "IT Infrastructure Consulting",
@@ -87,27 +132,190 @@
       "review": [
         {
           "@type": "Review",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-          "author": { "@type": "Person", "name": "Timothy" },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Timothy"
+          },
           "reviewBody": "Had a critical server outage and called Digital Culture IT for emergency support. Their tech had us back online fast — diagnosed the issue quickly, walked through the fix methodically instead of guessing, and got the server fully operational with zero data loss. No shortcuts, no wasted time, just competent troubleshooting under pressure. That's rare to find. Would use Digital Culture IT again without hesitation and recommend them to anyone who needs infrastructure support they can actually trust in a crisis."
         },
         {
           "@type": "Review",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-          "author": { "@type": "Person", "name": "Lisa" },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Lisa"
+          },
           "reviewBody": "We run a small online cookie business and had no idea where to start with a website. Digital Culture IT Solutions handled the whole thing — design, build, and hosting — and made it way less stressful than we expected. They explained everything in plain language instead of burying us in tech talk, got our site up quickly, and it looks great on phones, which matters a ton since most of our orders come from people browsing on their phones. Even after launch, when we had a small hosting question, they got back to us the same day. So glad we went with them — our online cookie orders have honestly never looked this good."
         },
         {
           "@type": "Review",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-          "author": { "@type": "Person", "name": "Tara" },
+          "reviewRating": {
+            "@type": "Rating",
+            "ratingValue": "5",
+            "bestRating": "5"
+          },
+          "author": {
+            "@type": "Person",
+            "name": "Tara"
+          },
           "reviewBody": "Digital Culture IT Solutions migrated our small medical office to Microsoft 365 with zero downtime and zero lost data. They set everything up with patient privacy in mind — secure mailboxes, proper access controls — and patiently trained our non-technical front-desk staff on Outlook, Teams, and SharePoint. Communication was clear every step of the way, and support has been fast whenever we've needed it. Highly recommend for any medical practice looking to modernize their IT."
         }
       ],
       "sameAs": [
         "https://github.com/estarobi50",
         "https://paypal.me/DigitalCultureit"
-      ]
+      ],
+      "slogan": "Enterprise-grade IT Solutions for Bergen County businesses.",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "telephone": "+1-551-236-4157",
+        "email": "digitalcultureits@gmail.com",
+        "areaServed": "US-NJ",
+        "availableLanguage": "English"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "IT services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "IT support (business hours)",
+              "description": "Same-day help desk and hands-on troubleshooting, remote or on site. Billed in 15-minute increments, no retainer.",
+              "provider": {
+                "@id": "https://digitalcultureit.com/#business"
+              }
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "priceCurrency": "USD",
+              "minPrice": 125,
+              "maxPrice": 165,
+              "unitCode": "HUR"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "After-hours and emergency IT support",
+              "description": "Urgent and after-hours troubleshooting.",
+              "provider": {
+                "@id": "https://digitalcultureit.com/#business"
+              }
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "priceCurrency": "USD",
+              "minPrice": 185,
+              "maxPrice": 245,
+              "unitCode": "HUR"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Network and infrastructure projects",
+              "description": "Network design, firewalls, VPN, Wi-Fi, servers, virtualization, backup and disaster recovery.",
+              "provider": {
+                "@id": "https://digitalcultureit.com/#business"
+              }
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "priceCurrency": "USD",
+              "minPrice": 150,
+              "maxPrice": 200,
+              "unitCode": "HUR"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "New workstation setup",
+              "description": "Per-device workstation setup and software deployment.",
+              "provider": {
+                "@id": "https://digitalcultureit.com/#business"
+              }
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "priceCurrency": "USD",
+              "minPrice": 150,
+              "maxPrice": 250,
+              "unitCode": "EA"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AWS cloud services and migration",
+              "description": "AWS architecture, landing zones, migrations including VMware-to-AWS, infrastructure as code, cost reviews.",
+              "provider": {
+                "@id": "https://digitalcultureit.com/#business"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Microsoft 365 deployment and migration",
+              "description": "Microsoft 365 setup, migration, security and staff training.",
+              "provider": {
+                "@id": "https://digitalcultureit.com/#business"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom web app development",
+              "description": "Client portals, intake forms, dashboards and internal tools, hosted on AWS in the client's own account.",
+              "provider": {
+                "@id": "https://digitalcultureit.com/#business"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website design and hosting",
+              "description": "Custom responsive websites, online stores, managed hosting, domains, email and SEO tuning.",
+              "provider": {
+                "@id": "https://digitalcultureit.com/#business"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI assistant setup and automation",
+              "description": "Microsoft Copilot, Claude and ChatGPT set up inside existing tools, with access controls and staff training.",
+              "provider": {
+                "@id": "https://digitalcultureit.com/#business"
+              }
+            }
+          }
+        ]
+      }
     }
     </script>
 
@@ -125,6 +333,26 @@
     }
     </script>
 
+    <!-- JSON-LD: WebPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": "https://digitalcultureit.com/#webpage",
+      "url": "https://digitalcultureit.com/",
+      "name": "Bergen County IT Support & AWS Cloud | Digital Culture IT",
+      "isPartOf": {
+        "@id": "https://digitalcultureit.com/#website"
+      },
+      "about": {
+        "@id": "https://digitalcultureit.com/#business"
+      },
+      "primaryImageOfPage": "https://digitalcultureit.com/og-image.jpg",
+      "dateModified": "2026-12-03",
+      "inLanguage": "en-US"
+    }
+    </script>
+
     <!-- JSON-LD: Founder (E-E-A-T signal) -->
     <script type="application/ld+json">
     {
@@ -133,8 +361,14 @@
       "@id": "https://digitalcultureit.com/#founder",
       "name": "Eric Starobinsky",
       "jobTitle": "Founder & Solutions Architect",
-      "hasCredential": { "@type": "EducationalOccupationalCredential", "name": "AWS Certified Solutions Architect", "credentialCategory": "certification" },
-      "worksFor": { "@id": "https://digitalcultureit.com/#business" },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "name": "AWS Certified Solutions Architect",
+        "credentialCategory": "certification"
+      },
+      "worksFor": {
+        "@id": "https://digitalcultureit.com/#business"
+      },
       "knowsAbout": [
         "Healthcare IT",
         "HIPAA Compliance",
@@ -145,7 +379,15 @@
         "Network Architecture",
         "IT Infrastructure Management"
       ],
-      "url": "https://github.com/estarobi50"
+      "url": "https://github.com/estarobi50",
+      "description": "Eric Starobinsky is the founder of Digital Culture IT Solutions in Bergen County, NJ, and an AWS Certified Solutions Architect with 25+ years of enterprise IT experience in cloud engineering, VMware virtualization and healthcare IT.",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Bergen County, New Jersey"
+      },
+      "sameAs": [
+        "https://github.com/estarobi50"
+      ]
     }
     </script>
 
@@ -193,6 +435,46 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "A 30-minute call where we learn your current setup, pain points, and goals. You'll leave with a written summary of findings and a recommended action plan, no obligation to proceed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is behind Digital Culture IT Solutions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Digital Culture IT Solutions is a founder-led IT support and AWS cloud consulting firm in Bergen County, NJ. It is run by Eric Starobinsky, an AWS Certified Solutions Architect with 25+ years in enterprise IT. You work directly with the person who designs and supports your systems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does IT support cost in Bergen County, NJ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our standard business-hours support is $125–$165 per hour, billed in 15-minute increments with no retainer. After-hours and emergency work is $185–$245 per hour. Prepaid blocks of 5, 10 or 20 hours lower the effective rate by about 8–18%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a monthly managed-services contract?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. There is no retainer or monthly contract. You get same-day help desk and hands-on troubleshooting, remote or on site, paid hourly or from a prepaid hour block. We focus on fixing and improving your systems rather than selling 24/7 remote monitoring."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you move us to AWS or Microsoft 365?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our founder is an AWS Certified Solutions Architect. We plan and run AWS migrations, including VMware-to-AWS moves, and Microsoft 365 migrations for email, Teams and SharePoint, testing everything before cutover to keep downtime to a minimum."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with medical and dental offices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our founder has years of healthcare IT experience, including EMR/EHR migrations and HIPAA-aware setups. We set up secure Microsoft 365 mailboxes, access controls and backups for small practices, and we design websites for local dental offices."
           }
         }
       ]
@@ -4474,6 +4756,41 @@ h1,h2,h3,.section-title,.hero h1.hero-headline,.logo,.footer-logo,.stat-number,.
                     </button>
                     <div class="faq-a"><p>A 30-minute call where we learn your current setup, pain points, and goals. You'll leave with a written summary of findings and a recommended action plan, no obligation to proceed.</p></div>
                 </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        Who is behind Digital Culture IT Solutions?
+                        <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" width="20" height="20" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+                    </button>
+                    <div class="faq-a"><p>Digital Culture IT Solutions is a founder-led IT support and AWS cloud consulting firm in Bergen County, NJ. It is run by Eric Starobinsky, an AWS Certified Solutions Architect with 25+ years in enterprise IT. You work directly with the person who designs and supports your systems.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        How much does IT support cost in Bergen County, NJ?
+                        <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" width="20" height="20" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+                    </button>
+                    <div class="faq-a"><p>Our standard business-hours support is $125–$165 per hour, billed in 15-minute increments with no retainer. After-hours and emergency work is $185–$245 per hour. Prepaid blocks of 5, 10 or 20 hours lower the effective rate by about 8–18%.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        Do I need a monthly managed-services contract?
+                        <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" width="20" height="20" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+                    </button>
+                    <div class="faq-a"><p>No. There is no retainer or monthly contract. You get same-day help desk and hands-on troubleshooting, remote or on site, paid hourly or from a prepaid hour block. We focus on fixing and improving your systems rather than selling 24/7 remote monitoring.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        Can you move us to AWS or Microsoft 365?
+                        <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" width="20" height="20" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+                    </button>
+                    <div class="faq-a"><p>Yes. Our founder is an AWS Certified Solutions Architect. We plan and run AWS migrations, including VMware-to-AWS moves, and Microsoft 365 migrations for email, Teams and SharePoint, testing everything before cutover to keep downtime to a minimum.</p></div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-q" aria-expanded="false">
+                        Do you work with medical and dental offices?
+                        <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" width="20" height="20" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5"/></svg>
+                    </button>
+                    <div class="faq-a"><p>Yes. Our founder has years of healthcare IT experience, including EMR/EHR migrations and HIPAA-aware setups. We set up secure Microsoft 365 mailboxes, access controls and backups for small practices, and we design websites for local dental offices.</p></div>
+                </div>
             </div>
         </div>
     </section>
@@ -4572,7 +4889,7 @@ h1,h2,h3,.section-title,.hero h1.hero-headline,.logo,.footer-logo,.stat-number,.
             <div class="footer-main">
                 <div class="footer-brand">
                     <div class="footer-logo">DIGITAL CULTURE</div>
-                    <p>Bergen County's trusted IT partner — infrastructure, cloud, security, and same-day support for small and mid-sized businesses since 1999.</p>
+                    <p>Digital Culture IT Solutions is a founder-led IT support and AWS cloud consulting firm in Bergen County, NJ, serving small and mid-sized businesses with same-day support since 1999.</p>
                     <div class="footer-social">
                         <a href="https://github.com/estarobi50" target="_blank" rel="noopener" aria-label="GitHub">
                             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg>
