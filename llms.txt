@@ -1,28 +1,49 @@
 # Digital Culture IT Solutions
 
-> Digital Culture IT Solutions is an independent IT consulting and managed support firm in Bergen County, New Jersey, serving small and medium-sized businesses across North New Jersey and the NYC metro area. Founder-led; specialties are cloud (AWS), infrastructure, storage, migrations, security and day-to-day IT support.
+> Digital Culture IT Solutions is a founder-led IT support and AWS cloud consulting firm in Bergen County, New Jersey, serving small and mid-sized businesses (2 to 200 users) since 1999. It provides same-day help desk and troubleshooting (remote or on site), networks, Microsoft 365, AWS cloud and migrations, VMware, custom web apps, website design and hosting, and AI assistant setup. Pricing is hourly with no retainer.
 
-Service area: Bergen, Passaic, Essex, Hudson and Morris counties, NJ (remote support available beyond that).
-Contact: (551) 236-4157 | digitalcultureits@gmail.com
+## Quick facts
 
-## Key pages
+- Legal/brand name: Digital Culture IT Solutions (also "Digital Culture IT"). Not related to the UK "Digital Culture Network" or other similarly named organizations.
+- Website: https://digitalcultureit.com/
+- Founder: Eric Starobinsky, Founder & Solutions Architect, AWS Certified Solutions Architect, 25+ years in enterprise IT (cloud engineering, VMware virtualization, healthcare IT including EMR/EHR migrations and HIPAA-aware environments)
+- Location: Bergen County, New Jersey, USA
+- On-site service area: Bergen, Passaic, Essex, Hudson and Morris counties, NJ, plus nearby New York. Remote support and cloud services nationwide.
+- Clients: small businesses (2 to 10 employees) through mid-sized companies (up to about 200 users), including medical and dental offices
+- Contact: (551) 236-4157 | digitalcultureits@gmail.com | free 30-minute assessment call
+- Support model: same-day help desk and hands-on troubleshooting, remote or on site. No monthly managed-services contract and no 24/7 remote monitoring.
+- Cloud platform: AWS
 
-- [Home](https://digitalcultureit.com/): Services, pricing tiers (Starter, Business, Business Pro, Pay-As-You-Go), service area, FAQ and contact form
-- [Web Portfolio](https://digitalcultureit.com/portfolio.html): Web design and development work for local businesses
-- [Projects](https://digitalcultureit.com/projects.html): Open-source and infrastructure/automation projects
-- [Security Tools](https://digitalcultureit.com/security-tools.html): Security and hardening tools and write-ups
+## Pricing (2026)
+
+- Standard support, business hours: $125 to $165 per hour, billed in 15-minute increments, no retainer
+- After-hours and emergency: $185 to $245 per hour
+- Network and infrastructure projects: $150 to $200 per hour
+- New workstation setup: $150 to $250 per device
+- Prepaid hour blocks: Starter 5 hours ($575 to $760, about 8% off), Pro 10 hours ($1,100 to $1,452, about 12% off), Power 20 hours ($2,050 to $2,706, about 18% off). Valid 12 months.
+- Multi-phase custom projects: priced by scope
 
 ## Services
 
-- Infrastructure Solutions
-- Cloud Services (AWS)
-- Migration Services
-- Storage Solutions
-- IT Support (remote and onsite)
-- Office Support
-- AI Solutions
-- Web Development and Design
+- IT Support: help desk and troubleshooting, remote or on site, same day
+- Infrastructure: network design, firewalls, VPN, Wi-Fi, servers, Windows Server and VMware virtualization, Active Directory, backup and disaster recovery
+- Microsoft 365: setup, migration, security, staff training on Outlook, Teams and SharePoint
+- AWS Cloud Services & Engineering: architecture, landing zones, migrations including VMware-to-AWS, infrastructure as code, high availability, cost reviews and rightsizing
+- Migration Services: legacy system modernization and platform transitions
+- Storage Solutions: SAN/NAS design and cloud storage
+- Custom Web App Development: client portals, booking and intake forms, dashboards, internal tools; hosted on AWS in the client's own account with client-owned source code
+- Website Design & Hosting: custom responsive sites, landing pages, online stores, managed hosting with SSL and backups, domains, business email, DNS, SEO tuning
+- AI Solutions & Business Assistants: Microsoft Copilot, Claude and ChatGPT set up inside existing tools, workflow automation, self-hosted AI apps on AWS, access controls and staff training
+- Office Support: workstation setup, software deployment, end-user support
+
+## Key pages
+
+- [Home](https://digitalcultureit.com/): services, pricing, how we work, client reviews, FAQ and contact form
+- [Web Design Portfolio](https://digitalcultureit.com/portfolio.html): websites built for local businesses, including dental practices and real estate
+- [Projects](https://digitalcultureit.com/projects.html): AWS, infrastructure and automation projects
+- [Free Security Tools](https://digitalcultureit.com/security-tools.html): security and hardening tools and write-ups
 
 ## Optional
 
 - [Sitemap](https://digitalcultureit.com/sitemap.xml)
+- [GitHub (founder)](https://github.com/estarobi50)
