@@ -77,9 +77,17 @@
       "address": {
         "@type": "PostalAddress",
         "addressRegion": "NJ",
-        "addressLocality": "Bergen County",
         "addressCountry": "US"
       },
+      "hasMap": "https://www.google.com/maps?cid=11620725969786698664",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      ],
       "areaServed": [
         {
           "@type": "AdministrativeArea",
@@ -125,7 +133,7 @@
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "5.0",
-        "reviewCount": "3",
+        "reviewCount": "4",
         "bestRating": "5",
         "worstRating": "1"
       },
@@ -171,6 +179,7 @@
         }
       ],
       "sameAs": [
+        "https://www.google.com/maps?cid=11620725969786698664",
         "https://github.com/estarobi50",
         "https://paypal.me/DigitalCultureit"
       ],
@@ -2402,6 +2411,25 @@
             letter-spacing: 0.5px;
         }
 
+        .google-rating {
+            text-align: center;
+            color: var(--light-grey);
+            font-size: 1rem;
+            margin: -2rem auto 0;
+            max-width: 40rem;
+        }
+        .google-rating strong { color: #fff; }
+        .google-rating-stars { color: #ffc940; letter-spacing: 2px; }
+        .google-rating a, .contact-meta a { color: var(--cyber-blue); text-decoration: underline; text-underline-offset: 3px; display: inline-flex; align-items: center; min-height: 44px; }
+        .contact-meta {
+            text-align: center;
+            color: var(--light-grey);
+            font-size: 0.95rem;
+            line-height: 1.6;
+            margin: 1rem auto 0;
+            max-width: 40rem;
+        }
+        .contact-meta span { display: block; }
         .testimonial-role {
             color: var(--light-grey);
             font-size: 0.92rem;
@@ -4674,6 +4702,7 @@ h1,h2,h3,.section-title,.hero h1.hero-headline,.logo,.footer-logo,.stat-number,.
         </div>
         <div class="container">
             <h2 class="section-title">What Clients Say</h2>
+            <p class="google-rating"><span class="google-rating-stars" aria-hidden="true">★★★★★</span> <strong>5.0</strong> on Google from 4 reviews · <a href="https://www.google.com/maps?cid=11620725969786698664" target="_blank" rel="noopener">Read all reviews on Google<span class="sr-only"> (opens in a new tab)</span></a></p>
             <div class="testimonials-grid">
                 <div class="testimonial-card">
                     <div class="testimonial-stars">★★★★★</div>
@@ -4867,6 +4896,7 @@ h1,h2,h3,.section-title,.hero h1.hero-headline,.logo,.footer-logo,.stat-number,.
                         <a href="tel:+15512364157">(551) 236-4157</a>
                     </div>
                 </div>
+                <p class="contact-meta"><span>Open 7 days, 9&nbsp;AM&ndash;5&nbsp;PM</span><span>On-site across Bergen, Passaic, Essex, Hudson and Morris counties, NJ</span><a href="https://www.google.com/maps?cid=11620725969786698664" target="_blank" rel="noopener">Find us on Google<span class="sr-only"> (opens in a new tab)</span></a></p>
 
                 <div class="contact-divider"><span>EXISTING CLIENTS</span></div>
 
@@ -4924,6 +4954,8 @@ h1,h2,h3,.section-title,.hero h1.hero-headline,.logo,.footer-logo,.stat-number,.
                     <ul>
                         <li><a href="tel:+15512364157">(551) 236-4157</a></li>
                         <li><a href="mailto:digitalcultureits@gmail.com">digitalcultureits@gmail.com</a></li>
+                        <li><a href="https://www.google.com/maps?cid=11620725969786698664" target="_blank" rel="noopener">Google reviews &amp; profile<span class="sr-only"> (opens in a new tab)</span></a></li>
+                        <li>Open 7 days, 9 AM&ndash;5 PM</li>
                         <li><a href="#contact">Submit a Request</a></li>
                         <li><a href="https://paypal.me/DigitalCultureit" target="_blank" rel="noopener">Pay an Invoice</a></li>
                     </ul>
@@ -4931,15 +4963,10 @@ h1,h2,h3,.section-title,.hero h1.hero-headline,.logo,.footer-logo,.stat-number,.
             </div>
             <div class="footer-bottom">
                 <p>&copy; 2026 Digital Culture IT Solutions. All rights reserved.</p>
-                <address itemscope itemtype="https://schema.org/ProfessionalService" style="font-style:normal;">
-                    <span itemprop="name" class="sr-only">Digital Culture IT Solutions</span>
-                    <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
-                        <span itemprop="addressLocality">Bergen County</span>,
-                        <span itemprop="addressRegion">NJ</span>
-                    </span>
-                    &nbsp;&mdash;&nbsp;Serving NJ &amp; NY&nbsp;&middot;
-                    <a href="tel:+15512364157" itemprop="telephone">(551) 236-4157</a>
-                    <!-- TODO: add Google Business Profile link once verified, e.g. <a href="https://g.page/r/..." rel="noopener" target="_blank">Google Business Profile</a> -->
+                <address style="font-style:normal;">
+                    Serving Bergen, Passaic, Essex, Hudson &amp; Morris counties, NJ&nbsp;&middot;
+                    <a href="tel:+15512364157">(551) 236-4157</a>&nbsp;&middot;
+                    <a href="https://www.google.com/maps?cid=11620725969786698664" target="_blank" rel="noopener">Google Business Profile<span class="sr-only"> (opens in a new tab)</span></a>
                 </address>
             </div>
         </div>
