@@ -1,0 +1,73 @@
+/* Blog styles for digitalcultureit.com — mirrors the main site's dark theme tokens. */
+:root{--cyber-blue:#00d9ff;--deep-black:#080f1e;--dark-grey:#0f1f35;--mid-grey:#162840;--white:#f0faff;--muted:#a9b8c9;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{max-width:100%;overflow-x:hidden}
+body{font-family:'Inter',sans-serif;background:#050d18;color:var(--white);line-height:1.7;padding-top:72px}
+img{max-width:100%;height:auto}
+a{color:var(--cyber-blue)}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--cyber-blue);color:#000;padding:.6rem 1rem;z-index:9999;font-family:'Space Grotesk',sans-serif;font-size:.8rem;text-decoration:none}
+.skip-link:focus{left:0}
+.container{max-width:1400px;margin:0 auto;padding:0 2rem}
+
+/* Header */
+header{position:fixed;top:0;left:0;right:0;z-index:1000;padding:.75rem 0;background:rgba(5,13,24,.92);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-bottom:1px solid rgba(0,217,255,.15)}
+.header-content{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.logo{font-family:'Space Grotesk',sans-serif;font-size:1.4rem;font-weight:700;color:var(--cyber-blue);text-transform:uppercase;letter-spacing:3px;line-height:1;text-shadow:0 0 8px rgba(0,217,255,.7),0 0 20px rgba(0,217,255,.3);text-decoration:none;display:block}
+.tagline{font-size:.7rem;letter-spacing:5px;text-transform:uppercase;margin-top:.3rem;color:#fff}
+nav ul{list-style:none;display:flex;gap:2rem}
+nav a{color:var(--white);text-decoration:none;font-weight:500;font-size:1rem;letter-spacing:1px;padding:.25rem 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current="page"]{color:var(--cyber-blue);border-bottom-color:var(--cyber-blue)}
+.header-phone{color:var(--cyber-blue);text-decoration:none;font-family:'Space Grotesk',sans-serif;font-weight:600;white-space:nowrap}
+@media(max-width:900px){nav{display:none}.container{padding:0 1.25rem}.logo{font-size:1.05rem;letter-spacing:2px}.tagline{font-size:.55rem;letter-spacing:3px}}
+
+/* Page hero */
+.page-hero{padding:4rem 0 2rem;border-bottom:1px solid rgba(0,217,255,.1)}
+.eyebrow{font-family:'Space Grotesk',sans-serif;font-size:.78rem;letter-spacing:3px;text-transform:uppercase;color:var(--cyber-blue);margin-bottom:1rem}
+h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(2rem,4.5vw,3.2rem);line-height:1.15;font-weight:700;max-width:900px}
+.lede{color:var(--muted);font-size:1.15rem;max-width:760px;margin-top:1.25rem}
+
+/* Post list */
+.post-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.5rem;padding:3rem 0 5rem}
+.post-card{background:var(--dark-grey);border:1px solid rgba(0,217,255,.15);border-radius:8px;padding:1.75rem;display:flex;flex-direction:column;gap:.75rem;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+a.post-card:hover,a.post-card:focus-visible{border-color:var(--cyber-blue);transform:translateY(-3px)}
+.post-card h2{font-family:'Space Grotesk',sans-serif;font-size:1.25rem;line-height:1.3;color:var(--white)}
+.post-card p{color:var(--muted);font-size:.95rem}
+.post-meta{font-size:.8rem;letter-spacing:1px;text-transform:uppercase;color:#7f93a8}
+.empty-note{padding:3rem 0 5rem;color:var(--muted)}
+
+/* Article */
+.article{max-width:760px;margin:0 auto;padding:3rem 0 4rem}
+.article .post-meta{margin-top:1rem}
+.article h2{font-family:'Space Grotesk',sans-serif;font-size:1.65rem;line-height:1.25;margin:2.75rem 0 1rem}
+.article h3{font-family:'Space Grotesk',sans-serif;font-size:1.2rem;margin:2rem 0 .75rem;color:var(--cyber-blue)}
+.article p,.article li{font-size:1.05rem;color:#dbe7f2}
+.article p{margin-bottom:1.1rem}
+.article ul,.article ol{margin:0 0 1.25rem 1.4rem}
+.article li{margin-bottom:.5rem}
+.article table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.98rem}
+.article th,.article td{border:1px solid rgba(0,217,255,.2);padding:.7rem .9rem;text-align:left}
+.article th{background:var(--mid-grey);font-family:'Space Grotesk',sans-serif}
+.callout{background:var(--dark-grey);border-left:3px solid var(--cyber-blue);padding:1.1rem 1.4rem;margin:1.75rem 0;border-radius:0 8px 8px 0}
+.faq details{border-bottom:1px solid rgba(0,217,255,.15);padding:1rem 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:1.05rem}
+.faq details p{margin-top:.75rem}
+.cta-box{background:linear-gradient(135deg,#0f1f35,#162840);border:1px solid rgba(0,217,255,.3);border-radius:12px;padding:2rem;margin:3rem 0 0;text-align:center}
+.cta-box h2{margin:0 0 .75rem}
+.btn{display:inline-block;background:var(--cyber-blue);color:#001018;font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:1px;text-decoration:none;padding:.9rem 1.8rem;border-radius:999px;margin-top:.75rem}
+.btn:hover,.btn:focus-visible{background:#fff}
+.crumbs{font-size:.85rem;color:#7f93a8;margin-bottom:1.25rem}
+.crumbs a{color:#7f93a8}
+
+/* Footer */
+footer{border-top:1px solid rgba(0,217,255,.15);background:rgba(4,10,20,.95)}
+.footer-main{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;padding:4rem 0 3rem}
+.footer-logo{font-family:'Space Grotesk',sans-serif;font-weight:700;letter-spacing:3px;color:var(--cyber-blue);margin-bottom:1rem}
+.footer-brand p{color:#8a98a8;font-size:.95rem;max-width:320px}
+.footer-col h3{font-family:'Space Grotesk',sans-serif;font-size:.75rem;letter-spacing:3px;text-transform:uppercase;color:var(--cyber-blue);margin-bottom:1.25rem}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:.7rem}
+.footer-col a{color:#9aa8b8;text-decoration:none;font-size:.95rem}
+.footer-col a:hover{color:var(--white)}
+.footer-bottom{border-top:1px solid rgba(0,217,255,.08);padding:1.25rem 0;color:#8a98a8;font-size:.85rem}
+@media(max-width:900px){.footer-main{grid-template-columns:1fr 1fr;gap:2rem}}
+@media(max-width:560px){.footer-main{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
