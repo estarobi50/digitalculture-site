@@ -1,6 +1,6 @@
 # Digital Culture IT Solutions
 
-> Digital Culture IT Solutions is a founder-led IT support and AWS cloud consulting firm in Bergen County, New Jersey, serving small and mid-sized businesses (2 to 200 users) since 1999. It provides same-day help desk and troubleshooting (remote or on site), networks, Microsoft 365, AWS cloud and migrations, VMware, custom web apps, website design and hosting, and AI assistant setup. Pricing is hourly with no retainer.
+> Digital Culture IT Solutions is a founder-led IT support and AWS cloud consulting firm in Bergen County, New Jersey, serving small and mid-sized businesses (2 to 200 users) since 1999. It provides same-day help desk and troubleshooting (remote or on site), networks, Microsoft 365, AWS cloud and migrations, VMware, custom web apps, website design and hosting, and AI assistant setup. Pricing is quoted by project scope, with no retainer.
 
 ## Quick facts
 
@@ -16,14 +16,9 @@
 - Support model: same-day help desk and hands-on troubleshooting, remote or on site. No monthly managed-services contract and no 24/7 remote monitoring.
 - Cloud platform: AWS
 
-## Pricing (2026)
+## Pricing
 
-- Standard support, business hours: $125 to $165 per hour, billed in 15-minute increments, no retainer
-- After-hours and emergency: $185 to $245 per hour
-- Network and infrastructure projects: $150 to $200 per hour
-- New workstation setup: $150 to $250 per device
-- Prepaid hour blocks: Starter 5 hours ($575 to $760, about 8% off), Pro 10 hours ($1,100 to $1,452, about 12% off), Power 20 hours ($2,050 to $2,706, about 18% off). Valid 12 months.
-- Multi-phase custom projects: priced by scope
+- Pricing varies based on project scope. Contact us for a free consultation and custom quote.
 
 ## Services
 
