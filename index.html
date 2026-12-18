@@ -4094,6 +4094,16 @@ h1,h2,h3,.section-title,.hero h1.hero-headline,.logo,.footer-logo,.stat-number,.
 /* Feature headings moved h4 -> h3 for heading order; keep their previous look */
 .why-choose .features-grid .feature-item h3{font-family:'Inter',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif!important;color:rgb(201,188,255)!important;letter-spacing:normal!important}
 </style>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/brand/favicon-192.png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<style id="brand-logo">
+a.brand-logo{display:inline-flex!important;align-items:center;line-height:0!important;flex-shrink:0;text-decoration:none;text-shadow:none!important}
+.brand-logo-img{display:block;height:44px;width:auto;max-width:none}
+.footer-brand-img{display:block;height:52px;width:auto;margin-bottom:1rem}
+@media(max-width:768px){.brand-logo-img{height:34px}.footer-brand-img{height:44px}}
+@media(max-width:360px){.brand-logo-img{height:28px}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -4149,10 +4159,7 @@ h1,h2,h3,.section-title,.hero h1.hero-headline,.logo,.footer-logo,.stat-number,.
     <header>
         <div class="container">
             <div class="header-content">
-                <div>
-                    <div class="logo">DIGITAL CULTURE</div>
-                    <div class="tagline">IT SOLUTIONS</div>
-                </div>
+                <a href="./" class="brand-logo"><img class="brand-logo-img" src="assets/brand/logo-96.webp" srcset="assets/brand/logo-48.webp 180w, assets/brand/logo-96.webp 360w, assets/brand/logo-144.webp 540w" sizes="(max-width:768px) 128px, 165px" width="165" height="44" alt="Digital Culture IT" decoding="async" fetchpriority="high"></a>
                 <nav id="main-nav">
                     <ul>
                         <li><a href="#services">Services</a></li>
@@ -4833,7 +4840,7 @@ h1,h2,h3,.section-title,.hero h1.hero-headline,.logo,.footer-logo,.stat-number,.
         <div class="container">
             <div class="footer-main">
                 <div class="footer-brand">
-                    <div class="footer-logo">DIGITAL CULTURE</div>
+                    <img class="footer-brand-img" src="assets/brand/logo-96.webp" srcset="assets/brand/logo-48.webp 180w, assets/brand/logo-96.webp 360w, assets/brand/logo-144.webp 540w" sizes="(max-width:768px) 165px, 195px" width="195" height="52" alt="Digital Culture IT" decoding="async" loading="lazy">
                     <p>Digital Culture IT Solutions is a founder-led IT support and AWS cloud consulting firm in Bergen County, NJ, serving small and mid-sized businesses with same-day support since 1999.</p>
                     <div class="footer-social">
                         <a href="https://github.com/estarobi50" target="_blank" rel="noopener" aria-label="GitHub">
