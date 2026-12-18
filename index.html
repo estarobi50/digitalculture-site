@@ -3194,18 +3194,6 @@ html.lenis,html.lenis body{height:auto}
         .hv-stage { transform: none !important; transition: none !important; will-change: auto !important; }
     }
     </style>
-<style>
-  #dc-intro{position:fixed;inset:0;z-index:2147483000;background:#000;display:flex;align-items:center;justify-content:center;
-    transition:opacity .8s ease,visibility .8s ease}
-  #dc-intro.dc-hide{opacity:0;visibility:hidden;pointer-events:none}
-  #dc-intro video{width:100%;height:100%;object-fit:contain;background:#000}
-  #dc-skip{position:absolute;right:24px;bottom:24px;padding:8px 18px;border:1px solid rgba(0,200,255,.6);border-radius:4px;
-    background:rgba(0,0,0,.5);color:#5fe0ff;font:600 13px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
-  #dc-sound{position:absolute;right:112px;bottom:24px;padding:8px 18px;border:1px solid rgba(0,200,255,.6);border-radius:4px;
-    background:rgba(0,0,0,.5);color:#5fe0ff;font:600 13px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
-  #dc-sound:hover,#dc-skip:hover{background:rgba(0,200,255,.15)}
-  html.dc-lock,html.dc-lock body{overflow:hidden}
-</style>
 <style id="hero-video-preview">
 #floating-code{display:none!important}
 .hero .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
@@ -3978,9 +3966,6 @@ header>*{position:relative;z-index:1}
    Tokens: ink #f4f7fb, muted text, blue action (#2f6fe0), lavender accent (--cyber-blue). */
 .hero{--hx-ink:#f4f7fb;--hx-muted:rgba(222,231,243,.78);--hx-line:rgba(255,255,255,.12);--hx-glass:rgba(13,19,32,.58);
   --hx-blue:#2f6fe0;--hx-blue-2:#1f4fc4;--hx-accent:var(--cyber-blue,#c9bcff);--brand-cyan:#20b8dc;--hx-sky:#8ec5ff;--hx-radius:14px}
-#dc-intro[hidden]{display:none}
-#dc-intro{transition:opacity .8s ease,visibility 0s linear 0s!important}
-#dc-intro.dc-hide{transition:opacity .8s ease,visibility 0s linear .8s!important}
 
 /* backdrop: fine grid + two soft glows, static (no animation cost) */
 .hero{isolation:isolate}
@@ -4041,11 +4026,6 @@ header>*{position:relative;z-index:1}
   font-size:.88rem;color:var(--hx-muted);animation:hxRise .9s .24s cubic-bezier(.16,1,.3,1) both}
 .hero .hero-trust li{display:inline-flex!important;align-items:center;gap:.45rem;margin:0!important;padding:0!important}
 .hero .hero-trust li > svg{width:15px;height:15px;color:#5fd38d;flex:none}
-.hero-watch{display:inline-flex;align-items:center;gap:.5rem;background:none;border:0;padding:.35rem 0;margin:0;font:inherit;color:var(--hx-ink);cursor:pointer;border-radius:6px}
-.hero-watch-icon{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.06);transition:background .2s ease,border-color .2s ease}
-.hero-watch-icon svg{width:12px;height:12px;margin-left:1px}
-.hero-watch:hover .hero-watch-icon{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5)}
-.hero-watch:focus-visible{outline:2px solid var(--hx-sky);outline-offset:3px}
 
 .price-card .cta-button{text-transform:none!important;letter-spacing:.03em!important}
 
@@ -4064,7 +4044,6 @@ header>*{position:relative;z-index:1}
   .hero .hero-actions{flex-direction:column!important;align-items:stretch!important}
   .hero .hero-actions .hero-btn{width:100%}
   .hero .hero-trust{gap:.4rem 1rem;font-size:.84rem}
-  .hero .hero-trust li:last-child{flex-basis:100%;justify-content:center}
 }
 @media (prefers-reduced-motion:reduce){
   .hero h1.hero-headline,.hero .hero-copy > p.hero-lede.hero-lede,.hero .hero-actions,.hero .hero-trust,.hero .hero-pulse{animation:none!important}
@@ -4117,14 +4096,6 @@ a.brand-logo{display:inline-flex!important;align-items:center;line-height:0!impo
   <div class="cine-stage"><div class="cine-img"></div><div class="cine-grade"></div><div class="cine-streak"></div></div>
   <div class="cine-fog"></div><div class="cine-vig"></div><div class="cine-grain"></div>
   <div class="cine-bar top"></div><div class="cine-bar bot"></div>
-</div>
-
-<div id="dc-intro" class="dc-hide" role="dialog" aria-modal="true" aria-label="Digital Culture IT Solutions intro video" hidden>
-  <video id="dc-intro-video" playsinline preload="none" poster="dc-intro-poster.jpg">
-    <source src="dc-intro.mp4" type="video/mp4">
-  </video>
-  <button id="dc-sound" type="button" aria-pressed="false">Sound off</button>
-  <button id="dc-skip" type="button">Skip</button>
 </div>
 
 <div id="floating-code" aria-hidden="true"></div>
@@ -4201,7 +4172,6 @@ a.brand-logo{display:inline-flex!important;align-items:center;line-height:0!impo
                 <ul class="hero-trust">
                     <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Free 30-minute call</li>
                     <li><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>No obligation</li>
-                    <li><button type="button" id="dc-watch" class="hero-watch"><span class="hero-watch-icon" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="M6 4.5v7l5.5-3.5z" fill="currentColor"/></svg></span>Watch the 9-second intro</button></li>
                 </ul>
             </div>
 
@@ -5818,60 +5788,6 @@ a.brand-logo{display:inline-flex!important;align-items:center;line-height:0!impo
 
   }
   if (document.readyState==='complete') init(); else window.addEventListener('load', init);
-})();
-</script>
-<script>
-(function () {
-  // Intro video is opt-in: it plays only when the visitor presses "Watch the intro".
-  var el = document.getElementById('dc-intro');
-  var v = document.getElementById('dc-intro-video');
-  var openBtn = document.getElementById('dc-watch');
-  var skip = document.getElementById('dc-skip');
-  var snd = document.getElementById('dc-sound');
-  var root = document.documentElement;
-  if (!el || !v || !openBtn) return;
-  var timer = null;
-
-  function paint() {
-    snd.textContent = v.muted ? 'Sound off' : 'Sound on';
-    snd.setAttribute('aria-pressed', String(!v.muted));
-  }
-  function onKey(e) {
-    if (e.key === 'Escape') { close(); return; }
-    if (e.key === 'Tab') {                       // keep focus inside the dialog
-      var f = [snd, skip], i = f.indexOf(document.activeElement);
-      e.preventDefault(); f[(i + (e.shiftKey ? f.length - 1 : 1)) % f.length].focus();
-    }
-  }
-  function close() {
-    if (el.hidden) return;
-    clearTimeout(timer);
-    v.pause();
-    el.classList.add('dc-hide');
-    root.classList.remove('dc-lock');
-    document.removeEventListener('keydown', onKey);
-    setTimeout(function () { el.hidden = true; }, 800);
-    openBtn.focus();
-  }
-  function open() {
-    el.hidden = false;
-    void el.offsetWidth;                         // let the fade-in transition run
-    el.classList.remove('dc-hide');
-    root.classList.add('dc-lock');
-    document.addEventListener('keydown', onKey);
-    try { v.currentTime = 0; } catch (e) {}
-    v.muted = false;                             // the click is a user gesture, so sound is allowed
-    var p = v.play();
-    if (p && p.catch) p.catch(function () { v.muted = true; paint(); v.play().catch(close); });
-    paint();
-    skip.focus();
-    timer = setTimeout(close, 12000);            // safety net
-  }
-  openBtn.addEventListener('click', open);
-  v.addEventListener('ended', close);
-  v.addEventListener('error', close);
-  skip.addEventListener('click', close);
-  snd.addEventListener('click', function (e) { e.stopPropagation(); v.muted = !v.muted; paint(); });
 })();
 </script>
 
